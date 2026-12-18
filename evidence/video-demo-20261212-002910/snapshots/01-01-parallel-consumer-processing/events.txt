@@ -1,0 +1,59 @@
+LAST SEEN   TYPE      REASON              OBJECT                                     MESSAGE
+55m         Normal    Killing             pod/analytics-consumer-74855c8695-7sjgd    Stopping container analytics-consumer
+55m         Normal    SuccessfulCreate    replicaset/analytics-consumer-74855c8695   Created pod: analytics-consumer-74855c8695-5772l
+55m         Normal    Scheduled           pod/analytics-consumer-74855c8695-5772l    Successfully assigned banking-a4/analytics-consumer-74855c8695-5772l to minikube
+55m         Normal    Pulled              pod/analytics-consumer-74855c8695-5772l    Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+55m         Normal    Created             pod/analytics-consumer-74855c8695-5772l    Container created
+55m         Normal    Started             pod/analytics-consumer-74855c8695-5772l    Container started
+53m         Normal    SuccessfulDelete    replicaset/analytics-consumer-74855c8695   Deleted pod: analytics-consumer-74855c8695-5772l
+53m         Normal    Killing             pod/analytics-consumer-74855c8695-5772l    Stopping container analytics-consumer
+53m         Normal    Killing             pod/analytics-consumer-74855c8695-cx5xn    Stopping container analytics-consumer
+53m         Normal    SuccessfulDelete    replicaset/analytics-consumer-74855c8695   Deleted pod: analytics-consumer-74855c8695-cx5xn
+53m         Warning   Unhealthy           pod/analytics-consumer-74855c8695-5772l    Readiness probe failed: Get "http://10.244.0.59:8080/ready": dial tcp 10.244.0.59:8080: connect: connection refused
+53m         Warning   Unhealthy           pod/analytics-consumer-74855c8695-cx5xn    Readiness probe failed: Get "http://10.244.0.51:8080/ready": dial tcp 10.244.0.51:8080: connect: connection refused
+53m         Normal    Scheduled           pod/analytics-consumer-74855c8695-bnsck    Successfully assigned banking-a4/analytics-consumer-74855c8695-bnsck to minikube
+53m         Normal    SuccessfulCreate    replicaset/analytics-consumer-74855c8695   Created pod: analytics-consumer-74855c8695-nd8v7
+53m         Normal    SuccessfulCreate    replicaset/analytics-consumer-74855c8695   Created pod: analytics-consumer-74855c8695-bnsck
+53m         Normal    Scheduled           pod/analytics-consumer-74855c8695-nd8v7    Successfully assigned banking-a4/analytics-consumer-74855c8695-nd8v7 to minikube
+53m         Normal    Created             pod/analytics-consumer-74855c8695-bnsck    Container created
+53m         Normal    Started             pod/analytics-consumer-74855c8695-bnsck    Container started
+53m         Normal    Pulled              pod/analytics-consumer-74855c8695-bnsck    Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+53m         Normal    Pulled              pod/analytics-consumer-74855c8695-nd8v7    Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+53m         Normal    Created             pod/analytics-consumer-74855c8695-nd8v7    Container created
+53m         Normal    Started             pod/analytics-consumer-74855c8695-nd8v7    Container started
+51m         Normal    Killing             pod/kafka-2                                Stopping container kafka
+50m         Normal    Created             pod/kafka-2                                Container created
+50m         Normal    Started             pod/kafka-2                                Container started
+50m         Normal    Scheduled           pod/kafka-2                                Successfully assigned banking-a4/kafka-2 to minikube
+50m         Normal    Pulled              pod/kafka-2                                Container image "bank-kafka:3.9.1" already present on machine and can be accessed by the pod
+50m         Warning   Unhealthy           pod/kafka-2                                Startup probe failed: dial tcp 10.244.0.62:9092: connect: connection refused
+28m         Normal    Scheduled           pod/analytics-consumer-74855c8695-qn2cz    Successfully assigned banking-a4/analytics-consumer-74855c8695-qn2cz to minikube
+28m         Normal    SuccessfulCreate    replicaset/analytics-consumer-74855c8695   Created pod: analytics-consumer-74855c8695-qn2cz
+28m         Normal    Killing             pod/analytics-consumer-74855c8695-bnsck    Stopping container analytics-consumer
+28m         Normal    Created             pod/analytics-consumer-74855c8695-qn2cz    Container created
+28m         Normal    Started             pod/analytics-consumer-74855c8695-qn2cz    Container started
+28m         Normal    Pulled              pod/analytics-consumer-74855c8695-qn2cz    Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+26m         Normal    Killing             pod/analytics-consumer-74855c8695-qn2cz    Stopping container analytics-consumer
+26m         Normal    SuccessfulDelete    replicaset/analytics-consumer-74855c8695   Deleted pod: analytics-consumer-74855c8695-nd8v7
+26m         Normal    ScalingReplicaSet   deployment/analytics-consumer              Scaled down replica set analytics-consumer-74855c8695 from 2 to 0
+26m         Normal    Killing             pod/analytics-consumer-74855c8695-nd8v7    Stopping container analytics-consumer
+26m         Normal    SuccessfulDelete    replicaset/analytics-consumer-74855c8695   Deleted pod: analytics-consumer-74855c8695-qn2cz
+26m         Normal    Scheduled           pod/analytics-consumer-74855c8695-zbwg6    Successfully assigned banking-a4/analytics-consumer-74855c8695-zbwg6 to minikube
+26m         Normal    SuccessfulCreate    replicaset/analytics-consumer-74855c8695   Created pod: analytics-consumer-74855c8695-zbwg6
+26m         Normal    SuccessfulCreate    replicaset/analytics-consumer-74855c8695   Created pod: analytics-consumer-74855c8695-84hjj
+26m         Normal    Scheduled           pod/analytics-consumer-74855c8695-84hjj    Successfully assigned banking-a4/analytics-consumer-74855c8695-84hjj to minikube
+26m         Normal    ScalingReplicaSet   deployment/analytics-consumer              Scaled up replica set analytics-consumer-74855c8695 from 0 to 2
+26m         Normal    Pulled              pod/analytics-consumer-74855c8695-84hjj    Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+26m         Normal    Started             pod/analytics-consumer-74855c8695-84hjj    Container started
+26m         Normal    Created             pod/analytics-consumer-74855c8695-84hjj    Container created
+26m         Normal    Created             pod/analytics-consumer-74855c8695-zbwg6    Container created
+26m         Normal    Started             pod/analytics-consumer-74855c8695-zbwg6    Container started
+26m         Normal    Pulled              pod/analytics-consumer-74855c8695-zbwg6    Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+25m         Normal    SuccessfulDelete    statefulset/kafka                          Delete Pod kafka-2 in StatefulSet kafka successful
+25m         Normal    Killing             pod/kafka-2                                Stopping container kafka
+24m         Normal    Scheduled           pod/kafka-2                                Successfully assigned banking-a4/kafka-2 to minikube
+24m         Normal    SuccessfulCreate    statefulset/kafka                          Create Pod kafka-2 in StatefulSet kafka successful
+24m         Normal    Created             pod/kafka-2                                Container created
+24m         Normal    Started             pod/kafka-2                                Container started
+24m         Normal    Pulled              pod/kafka-2                                Container image "bank-kafka:3.9.1" already present on machine and can be accessed by the pod
+24m         Warning   Unhealthy           pod/kafka-2                                Startup probe failed: dial tcp 10.244.0.66:9092: connect: connection refused

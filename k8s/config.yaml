@@ -1,0 +1,27 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: banking-a4-config
+  namespace: banking-a4
+data:
+  KAFKA_BOOTSTRAP_SERVERS: "kafka-bootstrap:9092"
+  KAFKA_TOPIC: "financial-events"
+  KAFKA_DLQ_TOPIC: "financial-events-dlq"
+  AUTO_OFFSET_RESET: "earliest"
+  RETRY_ATTEMPTS: "3"
+  RETRY_BACKOFF_SECONDS: "1"
+  FRAUD_THRESHOLD: "10000"
+  HEALTH_PORT: "8080"
+---
+# Local lab credentials only. Change these values before using outside Minikube.
+apiVersion: v1
+kind: Secret
+metadata:
+  name: banking-a4-secret
+  namespace: banking-a4
+type: Opaque
+stringData:
+  POSTGRES_USER: "banking_app"
+  POSTGRES_PASSWORD: "local-dev-change-me"
+  POSTGRES_DB: "banking"
+  DATABASE_URL: "postgresql://banking_app:local-dev-change-me@postgres:5432/banking"

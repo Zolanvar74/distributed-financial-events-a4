@@ -1,0 +1,168 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: producer
+  namespace: banking-a4
+spec:
+  selector:
+    app: producer
+  ports:
+    - name: http
+      port: 8000
+      targetPort: 8000
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: producer
+  namespace: banking-a4
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: producer
+  template:
+    metadata:
+      labels:
+        app: producer
+    spec:
+      containers:
+        - name: producer
+          image: bank-event-app:1.0
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: http
+              containerPort: 8000
+          envFrom:
+            - configMapRef:
+                name: banking-a4-config
+            - secretRef:
+                name: banking-a4-secret
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              cpu: 500m
+              memory: 512Mi
+          readinessProbe:
+            httpGet:
+              path: /ready
+              port: 8000
+            initialDelaySeconds: 5
+            periodSeconds: 5
+            failureThreshold: 30
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 20
+            periodSeconds: 10
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: analytics-consumer
+  namespace: banking-a4
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: analytics-consumer
+  template:
+    metadata:
+      labels:
+        app: analytics-consumer
+    spec:
+      containers:
+        - name: analytics-consumer
+          image: bank-event-app:1.0
+          imagePullPolicy: IfNotPresent
+          command: ["python", "-m", "app.consumer"]
+          ports:
+            - name: health
+              containerPort: 8080
+          envFrom:
+            - configMapRef:
+                name: banking-a4-config
+            - secretRef:
+                name: banking-a4-secret
+          env:
+            - name: APP_ROLE
+              value: "analytics"
+            - name: CONSUMER_GROUP
+              value: "analytics-group"
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              cpu: 500m
+              memory: 512Mi
+          readinessProbe:
+            httpGet:
+              path: /ready
+              port: 8080
+            initialDelaySeconds: 5
+            periodSeconds: 5
+            failureThreshold: 30
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8080
+            initialDelaySeconds: 20
+            periodSeconds: 10
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: fraud-consumer
+  namespace: banking-a4
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: fraud-consumer
+  template:
+    metadata:
+      labels:
+        app: fraud-consumer
+    spec:
+      containers:
+        - name: fraud-consumer
+          image: bank-event-app:1.0
+          imagePullPolicy: IfNotPresent
+          command: ["python", "-m", "app.consumer"]
+          ports:
+            - name: health
+              containerPort: 8080
+          envFrom:
+            - configMapRef:
+                name: banking-a4-config
+            - secretRef:
+                name: banking-a4-secret
+          env:
+            - name: APP_ROLE
+              value: "fraud"
+            - name: CONSUMER_GROUP
+              value: "fraud-group"
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              cpu: 500m
+              memory: 512Mi
+          readinessProbe:
+            httpGet:
+              path: /ready
+              port: 8080
+            initialDelaySeconds: 5
+            periodSeconds: 5
+            failureThreshold: 30
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8080
+            initialDelaySeconds: 20
+            periodSeconds: 10

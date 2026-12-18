@@ -1,0 +1,10 @@
+COMMAND:
+minikube kubectl -- -n banking-a4 exec deployment/producer -- python -m app.admin verify
+
+OUTPUT:
+DATABASE VERIFICATION
+analytics_events=2949
+fraud_events=2949
+suspicious_events=768
+event_id is PRIMARY KEY in both result tables; repeated IDs cannot create a second row.
+

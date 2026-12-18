@@ -1,0 +1,8 @@
+COMMAND:
+DLQ offsets before invalid event
+
+OUTPUT:
+financial-events-dlq:0:0
+financial-events-dlq:1:0
+financial-events-dlq:2:7
+

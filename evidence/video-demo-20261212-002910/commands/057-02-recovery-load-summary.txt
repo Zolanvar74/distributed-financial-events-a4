@@ -1,0 +1,37 @@
+COMMAND:
+60-event load after replacement
+
+OUTPUT:
+086 partition=1 offset=1673
+ACK 31/60 event_id=load-b5fb863cb21a49638e66eb1ceab3c567 partition=1 offset=1674
+ACK 32/60 event_id=load-1a8c641a83ec4df2953bcc2891c0508e partition=1 offset=1675
+ACK 33/60 event_id=load-4fd16e53a7544efbacef61ed87794409 partition=2 offset=463
+ACK 34/60 event_id=load-2af7b6f83f6c45c18df294820814a903 partition=0 offset=415
+ACK 35/60 event_id=load-8a88469d3b4b40f8abb0274f59a68c96 partition=1 offset=1676
+ACK 36/60 event_id=load-beaee48d4a9a408d897fec94eb91a97f partition=1 offset=1677
+ACK 37/60 event_id=load-6dadf6bb814541af9954e43490307fc8 partition=1 offset=1678
+ACK 38/60 event_id=load-cccf5028a61f410b9b9e623a79febc2c partition=1 offset=1679
+ACK 39/60 event_id=load-419b189ac222422ab6a6f9bee5e523ed partition=2 offset=464
+ACK 40/60 event_id=load-344979bd4bac4ecda47e82e378f74900 partition=0 offset=416
+ACK 41/60 event_id=load-531da68eb54e443090f26d70089874f1 partition=1 offset=1680
+ACK 42/60 event_id=load-4ca4a5e34d5e49b8b9adc3b8b551fd3f partition=1 offset=1681
+ACK 43/60 event_id=load-b1b1ca09759844d09d920bca7692f912 partition=1 offset=1682
+ACK 44/60 event_id=load-8c6852d6ea21455e8cf682a86b0859e3 partition=1 offset=1683
+ACK 45/60 event_id=load-89400f762b1b4349beed2cf1718501d8 partition=2 offset=465
+ACK 46/60 event_id=load-5f964dc54e254e728873c80748a5c064 partition=0 offset=417
+ACK 47/60 event_id=load-0674ddd7088d479cbce4db4612a435b0 partition=1 offset=1684
+ACK 48/60 event_id=load-cf7a810557e149be9d7dec4fdd673ef3 partition=1 offset=1685
+ACK 49/60 event_id=load-a528f0120baf4c9890a45e9302064563 partition=1 offset=1686
+ACK 50/60 event_id=load-834b521ac18942c8ac7a0ab8d9c4c718 partition=1 offset=1687
+ACK 51/60 event_id=load-59c879696b984a709f718cfd523b4021 partition=2 offset=466
+ACK 52/60 event_id=load-cf472da1d6e6499298f9b63415cb228e partition=0 offset=418
+ACK 53/60 event_id=load-2aa45478f8bd4cd9b66d6dd5021f979f partition=1 offset=1688
+ACK 54/60 event_id=load-bfab660120814726825aae0a2fc09fbc partition=1 offset=1689
+ACK 55/60 event_id=load-d436b53659524235a28362423ee7043d partition=1 offset=1690
+ACK 56/60 event_id=load-576dd1e69a83406b9aaaad70fa751f49 partition=1 offset=1691
+ACK 57/60 event_id=load-4713e78a409544e6a56f3ec1d1f63c75 partition=2 offset=467
+ACK 58/60 event_id=load-f19f1d22afeb4986a7cb2975d970beab partition=0 offset=419
+ACK 59/60 event_id=load-74d82574b86b40d48ed7053721eb1619 partition=1 offset=1692
+ACK 60/60 event_id=load-3acdf30e19aa46a69e053a06d981c2eb partition=1 offset=1693
+LOAD_FINISHED acknowledged=60 failed=0 requested=60
+

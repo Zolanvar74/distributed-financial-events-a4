@@ -1,0 +1,464 @@
+LAST SEEN   TYPE      REASON              OBJECT                                     MESSAGE
+50m         Normal    Scheduled           pod/producer-6dcb44bd6d-sxthp              Successfully assigned banking-a4/producer-6dcb44bd6d-sxthp to minikube
+50m         Normal    Scheduled           pod/analytics-consumer-66bc5fbd97-vpq7c    Successfully assigned banking-a4/analytics-consumer-66bc5fbd97-vpq7c to minikube
+49m         Normal    Scheduled           pod/kafka-1                                Successfully assigned banking-a4/kafka-1 to minikube
+49m         Normal    Scheduled           pod/analytics-consumer-66bc5fbd97-tkclf    Successfully assigned banking-a4/analytics-consumer-66bc5fbd97-tkclf to minikube
+48m         Normal    Scheduled           pod/kafka-0                                Successfully assigned banking-a4/kafka-0 to minikube
+5m36s       Normal    Scheduled           pod/analytics-consumer-66bc5fbd97-t2mgm    Successfully assigned banking-a4/analytics-consumer-66bc5fbd97-t2mgm to minikube
+50m         Normal    Scheduled           pod/kafka-2                                Successfully assigned banking-a4/kafka-2 to minikube
+21m         Normal    Scheduled           pod/kafka-2                                Successfully assigned banking-a4/kafka-2 to minikube
+39m         Normal    Scheduled           pod/analytics-consumer-66bc5fbd97-l5vq5    Successfully assigned banking-a4/analytics-consumer-66bc5fbd97-l5vq5 to minikube
+59s         Normal    Scheduled           pod/kafka-2                                Successfully assigned banking-a4/kafka-2 to minikube
+5m36s       Normal    Scheduled           pod/analytics-consumer-66bc5fbd97-kq6p9    Successfully assigned banking-a4/analytics-consumer-66bc5fbd97-kq6p9 to minikube
+50m         Normal    Scheduled           pod/kafka-topic-init-q2rsb                 Successfully assigned banking-a4/kafka-topic-init-q2rsb to minikube
+29m         Normal    Scheduled           pod/analytics-consumer-66bc5fbd97-cdrvd    Successfully assigned banking-a4/analytics-consumer-66bc5fbd97-cdrvd to minikube
+49m         Normal    Scheduled           pod/fraud-consumer-7d5bbd55c8-mzpvn        Successfully assigned banking-a4/fraud-consumer-7d5bbd55c8-mzpvn to minikube
+50m         Normal    Scheduled           pod/fraud-consumer-7d5bbd55c8-qbpmt        Successfully assigned banking-a4/fraud-consumer-7d5bbd55c8-qbpmt to minikube
+29m         Normal    Scheduled           pod/analytics-consumer-66bc5fbd97-88qh9    Successfully assigned banking-a4/analytics-consumer-66bc5fbd97-88qh9 to minikube
+14m         Normal    Scheduled           pod/analytics-consumer-66bc5fbd97-4ljd9    Successfully assigned banking-a4/analytics-consumer-66bc5fbd97-4ljd9 to minikube
+50m         Normal    Scheduled           pod/postgres-0                             Successfully assigned banking-a4/postgres-0 to minikube
+46h         Warning   Unhealthy           pod/postgres-0                             Liveness probe failed: command timed out: "sh -c pg_isready -U \"$POSTGRES_USER\" -d \"$POSTGRES_DB\"" timed out after 1s
+46h         Warning   Unhealthy           pod/postgres-0                             Readiness probe failed: command timed out: "sh -c pg_isready -U \"$POSTGRES_USER\" -d \"$POSTGRES_DB\"" timed out after 1s
+46h         Warning   Unhealthy           pod/kafka-2                                Liveness probe failed: dial tcp 10.244.0.70:9092: i/o timeout
+46h         Warning   Unhealthy           pod/kafka-0                                Liveness probe failed: dial tcp 10.244.0.57:9092: i/o timeout
+46h         Warning   Unhealthy           pod/kafka-0                                Readiness probe failed: dial tcp 10.244.0.57:9092: i/o timeout
+46h         Normal    Killing             pod/kafka-1                                Container kafka failed liveness probe, will be restarted
+46h         Normal    Killing             pod/analytics-consumer-74855c8695-4hqld    Container analytics-consumer failed liveness probe, will be restarted
+46h         Normal    Killing             pod/analytics-consumer-74855c8695-c77fs    Container analytics-consumer failed liveness probe, will be restarted
+46h         Warning   BackOff             pod/analytics-consumer-74855c8695-c77fs    Back-off restarting failed container analytics-consumer in pod analytics-consumer-74855c8695-c77fs_banking-a4(794216cc-6319-40dd-beff-4fc5c3079f44)
+46h         Warning   BackOff             pod/analytics-consumer-74855c8695-4hqld    Back-off restarting failed container analytics-consumer in pod analytics-consumer-74855c8695-4hqld_banking-a4(ead3b303-761b-4cd0-8c6f-de6c98b76b0b)
+46h         Warning   BackOff             pod/fraud-consumer-6665c46d96-7gsv5        Back-off restarting failed container fraud-consumer in pod fraud-consumer-6665c46d96-7gsv5_banking-a4(cfabdada-2e0f-4780-83a7-9ee8c33d8d79)
+46h         Warning   BackOff             pod/fraud-consumer-6665c46d96-9qzxp        Back-off restarting failed container fraud-consumer in pod fraud-consumer-6665c46d96-9qzxp_banking-a4(c2c4e6ec-b549-4630-922b-b3bc75792b71)
+46h         Warning   BackOff             pod/producer-8465b9bc7-cjqzf               Back-off restarting failed container producer in pod producer-8465b9bc7-cjqzf_banking-a4(7da19686-8d48-4c1d-924f-35535a8b265a)
+46h         Normal    Pulled              pod/kafka-2                                Container image "bank-kafka:3.9.1" already present on machine and can be accessed by the pod
+46h         Normal    Started             pod/kafka-2                                Container started
+46h         Warning   Unhealthy           pod/kafka-2                                Readiness probe failed: dial tcp 10.244.0.70:9092: connect: connection refused
+46h         Normal    Pulled              pod/kafka-0                                Container image "bank-kafka:3.9.1" already present on machine and can be accessed by the pod
+46h         Normal    Created             pod/kafka-0                                Container created
+46h         Normal    Started             pod/kafka-0                                Container started
+46h         Normal    Created             pod/kafka-2                                Container created
+46h         Warning   Unhealthy           pod/kafka-1                                Startup probe failed: dial tcp 10.244.0.56:9092: connect: connection refused
+46h         Normal    Started             pod/analytics-consumer-74855c8695-4hqld    Container started
+46h         Normal    Pulled              pod/fraud-consumer-6665c46d96-9qzxp        Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+46h         Normal    Created             pod/fraud-consumer-6665c46d96-9qzxp        Container created
+46h         Normal    Created             pod/analytics-consumer-74855c8695-4hqld    Container created
+46h         Normal    Started             pod/fraud-consumer-6665c46d96-9qzxp        Container started
+46h         Normal    Pulled              pod/analytics-consumer-74855c8695-4hqld    Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+46h         Normal    Started             pod/postgres-0                             Container started
+46h         Normal    Pulled              pod/postgres-0                             Container image "postgres:16.6-alpine" already present on machine and can be accessed by the pod
+46h         Normal    Created             pod/postgres-0                             Container created
+46h         Normal    Pulled              pod/producer-8465b9bc7-cjqzf               Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+46h         Normal    Created             pod/producer-8465b9bc7-cjqzf               Container created
+46h         Normal    Started             pod/fraud-consumer-6665c46d96-7gsv5        Container started
+46h         Normal    Started             pod/producer-8465b9bc7-cjqzf               Container started
+46h         Normal    Pulled              pod/fraud-consumer-6665c46d96-7gsv5        Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+46h         Normal    Created             pod/fraud-consumer-6665c46d96-7gsv5        Container created
+46h         Normal    Pulled              pod/analytics-consumer-74855c8695-c77fs    Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+46h         Normal    Started             pod/analytics-consumer-74855c8695-c77fs    Container started
+46h         Normal    Created             pod/analytics-consumer-74855c8695-c77fs    Container created
+46h         Warning   Unhealthy           pod/analytics-consumer-74855c8695-c77fs    Readiness probe failed: Get "http://10.244.0.69:8080/ready": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+46h         Warning   Unhealthy           pod/fraud-consumer-6665c46d96-9qzxp        Liveness probe failed: Get "http://10.244.0.52:8080/health": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+46h         Warning   Unhealthy           pod/kafka-2                                Readiness probe failed: dial tcp 10.244.0.70:9092: i/o timeout
+46h         Warning   Unhealthy           pod/analytics-consumer-74855c8695-c77fs    Liveness probe failed: Get "http://10.244.0.69:8080/health": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+46h         Warning   Unhealthy           pod/fraud-consumer-6665c46d96-7gsv5        Liveness probe failed: Get "http://10.244.0.55:8080/health": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+46h         Warning   Unhealthy           pod/analytics-consumer-74855c8695-4hqld    Liveness probe failed: Get "http://10.244.0.68:8080/health": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+46h         Warning   Unhealthy           pod/analytics-consumer-74855c8695-4hqld    Readiness probe failed: Get "http://10.244.0.68:8080/ready": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+46h         Warning   Unhealthy           pod/fraud-consumer-6665c46d96-9qzxp        Readiness probe failed: Get "http://10.244.0.52:8080/ready": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+46h         Warning   Unhealthy           pod/fraud-consumer-6665c46d96-7gsv5        Readiness probe failed: Get "http://10.244.0.55:8080/ready": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+46h         Warning   Unhealthy           pod/producer-8465b9bc7-cjqzf               Liveness probe failed: Get "http://10.244.0.58:8000/health": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+46h         Warning   Unhealthy           pod/producer-8465b9bc7-cjqzf               Readiness probe failed: Get "http://10.244.0.58:8000/ready": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+103m        Normal    SandboxChanged      pod/fraud-consumer-6665c46d96-9qzxp        Pod sandbox changed, it will be killed and re-created.
+103m        Normal    SandboxChanged      pod/analytics-consumer-74855c8695-4hqld    Pod sandbox changed, it will be killed and re-created.
+103m        Normal    SandboxChanged      pod/kafka-1                                Pod sandbox changed, it will be killed and re-created.
+103m        Normal    SandboxChanged      pod/producer-8465b9bc7-cjqzf               Pod sandbox changed, it will be killed and re-created.
+103m        Normal    SandboxChanged      pod/kafka-2                                Pod sandbox changed, it will be killed and re-created.
+103m        Normal    SandboxChanged      pod/fraud-consumer-6665c46d96-7gsv5        Pod sandbox changed, it will be killed and re-created.
+103m        Normal    SandboxChanged      pod/kafka-0                                Pod sandbox changed, it will be killed and re-created.
+103m        Normal    SandboxChanged      pod/postgres-0                             Pod sandbox changed, it will be killed and re-created.
+103m        Normal    SandboxChanged      pod/analytics-consumer-74855c8695-c77fs    Pod sandbox changed, it will be killed and re-created.
+103m        Normal    Pulled              pod/fraud-consumer-6665c46d96-9qzxp        Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+103m        Normal    Pulled              pod/kafka-1                                Container image "bank-kafka:3.9.1" already present on machine and can be accessed by the pod
+103m        Normal    Pulled              pod/producer-8465b9bc7-cjqzf               Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+103m        Normal    Pulled              pod/analytics-consumer-74855c8695-c77fs    Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+103m        Normal    Pulled              pod/postgres-0                             Container image "postgres:16.6-alpine" already present on machine and can be accessed by the pod
+103m        Normal    Pulled              pod/analytics-consumer-74855c8695-4hqld    Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+103m        Normal    Pulled              pod/kafka-0                                Container image "bank-kafka:3.9.1" already present on machine and can be accessed by the pod
+103m        Normal    Started             pod/fraud-consumer-6665c46d96-9qzxp        Container started
+103m        Normal    Created             pod/kafka-0                                Container created
+103m        Normal    Created             pod/fraud-consumer-6665c46d96-9qzxp        Container created
+103m        Normal    Pulled              pod/kafka-2                                Container image "bank-kafka:3.9.1" already present on machine and can be accessed by the pod
+103m        Normal    Pulled              pod/fraud-consumer-6665c46d96-7gsv5        Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+103m        Normal    Created             pod/analytics-consumer-74855c8695-4hqld    Container created
+103m        Normal    Created             pod/postgres-0                             Container created
+103m        Normal    Created             pod/analytics-consumer-74855c8695-c77fs    Container created
+103m        Normal    Started             pod/kafka-0                                Container started
+103m        Normal    Created             pod/producer-8465b9bc7-cjqzf               Container created
+103m        Normal    Created             pod/kafka-1                                Container created
+103m        Normal    Started             pod/analytics-consumer-74855c8695-4hqld    Container started
+103m        Normal    Started             pod/kafka-1                                Container started
+103m        Normal    Created             pod/kafka-2                                Container created
+103m        Normal    Created             pod/fraud-consumer-6665c46d96-7gsv5        Container created
+103m        Normal    Started             pod/producer-8465b9bc7-cjqzf               Container started
+103m        Normal    Started             pod/fraud-consumer-6665c46d96-7gsv5        Container started
+103m        Normal    Started             pod/kafka-2                                Container started
+103m        Normal    Started             pod/analytics-consumer-74855c8695-c77fs    Container started
+103m        Normal    Started             pod/postgres-0                             Container started
+103m        Warning   Unhealthy           pod/fraud-consumer-6665c46d96-9qzxp        Readiness probe failed: Get "http://10.244.0.9:8080/ready": dial tcp 10.244.0.9:8080: connect: connection refused
+103m        Warning   Unhealthy           pod/analytics-consumer-74855c8695-c77fs    Readiness probe failed: Get "http://10.244.0.25:8080/ready": dial tcp 10.244.0.25:8080: connect: connection refused
+103m        Warning   Unhealthy           pod/analytics-consumer-74855c8695-4hqld    Readiness probe failed: Get "http://10.244.0.13:8080/ready": dial tcp 10.244.0.13:8080: connect: connection refused
+103m        Warning   Unhealthy           pod/fraud-consumer-6665c46d96-7gsv5        Readiness probe failed: Get "http://10.244.0.23:8080/ready": dial tcp 10.244.0.23:8080: connect: connection refused
+103m        Warning   Unhealthy           pod/producer-8465b9bc7-cjqzf               Readiness probe failed: Get "http://10.244.0.24:8000/ready": dial tcp 10.244.0.24:8000: connect: connection refused
+102m        Warning   Unhealthy           pod/kafka-2                                Startup probe failed: dial tcp 10.244.0.27:9092: connect: connection refused
+102m        Warning   Unhealthy           pod/kafka-1                                Startup probe failed: dial tcp 10.244.0.16:9092: connect: connection refused
+102m        Warning   Unhealthy           pod/kafka-0                                Startup probe failed: dial tcp 10.244.0.10:9092: connect: connection refused
+102m        Warning   Unhealthy           pod/fraud-consumer-6665c46d96-7gsv5        Readiness probe failed: HTTP probe failed with statuscode: 503
+102m        Warning   Unhealthy           pod/producer-8465b9bc7-cjqzf               Readiness probe failed: Get "http://10.244.0.24:8000/ready": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+102m        Warning   Unhealthy           pod/analytics-consumer-74855c8695-c77fs    Readiness probe failed: HTTP probe failed with statuscode: 503
+102m        Warning   Unhealthy           pod/analytics-consumer-74855c8695-4hqld    Readiness probe failed: HTTP probe failed with statuscode: 503
+102m        Warning   Unhealthy           pod/fraud-consumer-6665c46d96-9qzxp        Readiness probe failed: HTTP probe failed with statuscode: 503
+99m         Normal    SuccessfulCreate    job/kafka-topic-init                       Created pod: kafka-topic-init-b4vkr
+99m         Normal    Scheduled           pod/kafka-topic-init-b4vkr                 Successfully assigned banking-a4/kafka-topic-init-b4vkr to minikube
+99m         Normal    Killing             pod/kafka-2                                Stopping container kafka
+99m         Normal    Created             pod/kafka-topic-init-b4vkr                 Container created
+99m         Normal    Started             pod/kafka-topic-init-b4vkr                 Container started
+99m         Normal    Pulled              pod/kafka-topic-init-b4vkr                 Container image "bank-kafka:3.9.1" already present on machine and can be accessed by the pod
+99m         Normal    Killing             pod/postgres-0                             Stopping container postgres
+99m         Normal    Scheduled           pod/postgres-0                             Successfully assigned banking-a4/postgres-0 to minikube
+99m         Normal    Scheduled           pod/producer-879984458-qwp4x               Successfully assigned banking-a4/producer-879984458-qwp4x to minikube
+99m         Normal    ScalingReplicaSet   deployment/producer                        Scaled up replica set producer-879984458 from 0 to 1
+99m         Normal    SuccessfulCreate    replicaset/producer-879984458              Created pod: producer-879984458-qwp4x
+99m         Normal    SuccessfulCreate    replicaset/analytics-consumer-7dc8848569   Created pod: analytics-consumer-7dc8848569-4vb4l
+99m         Normal    ScalingReplicaSet   deployment/analytics-consumer              Scaled up replica set analytics-consumer-7dc8848569 from 0 to 1
+99m         Normal    Scheduled           pod/analytics-consumer-7dc8848569-4vb4l    Successfully assigned banking-a4/analytics-consumer-7dc8848569-4vb4l to minikube
+99m         Normal    Scheduled           pod/fraud-consumer-687f947b9c-d7x28        Successfully assigned banking-a4/fraud-consumer-687f947b9c-d7x28 to minikube
+99m         Normal    Pulled              pod/producer-879984458-qwp4x               Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+99m         Normal    Created             pod/postgres-0                             Container created
+99m         Normal    SuccessfulCreate    replicaset/fraud-consumer-687f947b9c       Created pod: fraud-consumer-687f947b9c-d7x28
+99m         Normal    ScalingReplicaSet   deployment/fraud-consumer                  Scaled up replica set fraud-consumer-687f947b9c from 0 to 1
+99m         Normal    Pulled              pod/postgres-0                             Container image "postgres:16.6-alpine" already present on machine and can be accessed by the pod
+99m         Normal    Started             pod/postgres-0                             Container started
+99m         Normal    Created             pod/producer-879984458-qwp4x               Container created
+99m         Normal    Pulled              pod/analytics-consumer-7dc8848569-4vb4l    Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+99m         Normal    Started             pod/producer-879984458-qwp4x               Container started
+99m         Normal    Scheduled           pod/kafka-2                                Successfully assigned banking-a4/kafka-2 to minikube
+99m         Normal    Created             pod/analytics-consumer-7dc8848569-4vb4l    Container created
+99m         Normal    Started             pod/fraud-consumer-687f947b9c-d7x28        Container started
+99m         Normal    Created             pod/fraud-consumer-687f947b9c-d7x28        Container created
+99m         Normal    Pulled              pod/fraud-consumer-687f947b9c-d7x28        Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+99m         Normal    Started             pod/analytics-consumer-7dc8848569-4vb4l    Container started
+99m         Normal    Created             pod/kafka-2                                Container created
+99m         Normal    Pulled              pod/kafka-2                                Container image "bank-kafka:3.9.1" already present on machine and can be accessed by the pod
+99m         Normal    Started             pod/kafka-2                                Container started
+99m         Warning   Unhealthy           pod/fraud-consumer-687f947b9c-d7x28        Readiness probe failed: HTTP probe failed with statuscode: 503
+99m         Warning   Unhealthy           pod/analytics-consumer-7dc8848569-4vb4l    Readiness probe failed: HTTP probe failed with statuscode: 503
+99m         Normal    ScalingReplicaSet   deployment/producer                        Scaled down replica set producer-8465b9bc7 from 1 to 0
+99m         Normal    Killing             pod/producer-8465b9bc7-cjqzf               Stopping container producer
+99m         Normal    SuccessfulDelete    replicaset/producer-8465b9bc7              Deleted pod: producer-8465b9bc7-cjqzf
+99m         Normal    ScalingReplicaSet   deployment/fraud-consumer                  Scaled down replica set fraud-consumer-6665c46d96 from 2 to 1
+99m         Normal    SuccessfulCreate    replicaset/fraud-consumer-687f947b9c       Created pod: fraud-consumer-687f947b9c-sfpbv
+99m         Normal    ScalingReplicaSet   deployment/analytics-consumer              Scaled down replica set analytics-consumer-74855c8695 from 2 to 1
+99m         Normal    ScalingReplicaSet   deployment/analytics-consumer              Scaled up replica set analytics-consumer-7dc8848569 from 1 to 2
+99m         Normal    ScalingReplicaSet   deployment/fraud-consumer                  Scaled up replica set fraud-consumer-687f947b9c from 1 to 2
+99m         Normal    Scheduled           pod/analytics-consumer-7dc8848569-lz5zt    Successfully assigned banking-a4/analytics-consumer-7dc8848569-lz5zt to minikube
+99m         Normal    SuccessfulDelete    replicaset/analytics-consumer-74855c8695   Deleted pod: analytics-consumer-74855c8695-4hqld
+99m         Normal    Scheduled           pod/fraud-consumer-687f947b9c-sfpbv        Successfully assigned banking-a4/fraud-consumer-687f947b9c-sfpbv to minikube
+99m         Normal    Killing             pod/analytics-consumer-74855c8695-4hqld    Stopping container analytics-consumer
+99m         Normal    SuccessfulCreate    replicaset/analytics-consumer-7dc8848569   Created pod: analytics-consumer-7dc8848569-lz5zt
+99m         Normal    SuccessfulDelete    replicaset/fraud-consumer-6665c46d96       Deleted pod: fraud-consumer-6665c46d96-9qzxp
+99m         Normal    Killing             pod/fraud-consumer-6665c46d96-9qzxp        Stopping container fraud-consumer
+99m         Normal    Created             pod/fraud-consumer-687f947b9c-sfpbv        Container created
+99m         Normal    Pulled              pod/fraud-consumer-687f947b9c-sfpbv        Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+99m         Normal    Started             pod/fraud-consumer-687f947b9c-sfpbv        Container started
+99m         Warning   Unhealthy           pod/analytics-consumer-74855c8695-4hqld    Readiness probe failed: Get "http://10.244.0.13:8080/ready": read tcp 10.244.0.1:41738->10.244.0.13:8080: read: connection reset by peer
+99m         Normal    Pulled              pod/analytics-consumer-7dc8848569-lz5zt    Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+99m         Normal    Created             pod/analytics-consumer-7dc8848569-lz5zt    Container created
+99m         Warning   Unhealthy           pod/fraud-consumer-6665c46d96-9qzxp        Readiness probe failed: Get "http://10.244.0.9:8080/ready": read tcp 10.244.0.1:53674->10.244.0.9:8080: read: connection reset by peer
+99m         Normal    Started             pod/analytics-consumer-7dc8848569-lz5zt    Container started
+99m         Warning   Unhealthy           pod/fraud-consumer-687f947b9c-sfpbv        Readiness probe failed: HTTP probe failed with statuscode: 503
+99m         Normal    Completed           job/kafka-topic-init                       Job completed
+99m         Normal    ScalingReplicaSet   deployment/analytics-consumer              Scaled down replica set analytics-consumer-74855c8695 from 1 to 0
+99m         Normal    SuccessfulDelete    replicaset/analytics-consumer-74855c8695   Deleted pod: analytics-consumer-74855c8695-c77fs
+99m         Normal    Killing             pod/analytics-consumer-74855c8695-c77fs    Stopping container analytics-consumer
+99m         Warning   Unhealthy           pod/kafka-2                                Startup probe failed: dial tcp 10.244.0.53:9092: connect: connection refused
+99m         Normal    ScalingReplicaSet   deployment/fraud-consumer                  Scaled down replica set fraud-consumer-6665c46d96 from 1 to 0
+99m         Normal    SuccessfulDelete    replicaset/fraud-consumer-6665c46d96       Deleted pod: fraud-consumer-6665c46d96-7gsv5
+99m         Normal    Killing             pod/fraud-consumer-6665c46d96-7gsv5        Stopping container fraud-consumer
+99m         Warning   Unhealthy           pod/fraud-consumer-6665c46d96-7gsv5        Readiness probe failed: Get "http://10.244.0.23:8080/ready": read tcp 10.244.0.1:52948->10.244.0.23:8080: read: connection reset by peer
+99m         Normal    Killing             pod/kafka-1                                Stopping container kafka
+99m         Normal    Scheduled           pod/kafka-1                                Successfully assigned banking-a4/kafka-1 to minikube
+99m         Normal    Pulled              pod/kafka-1                                Container image "bank-kafka:3.9.1" already present on machine and can be accessed by the pod
+99m         Normal    Started             pod/kafka-1                                Container started
+99m         Normal    Created             pod/kafka-1                                Container created
+99m         Warning   Unhealthy           pod/kafka-1                                Startup probe failed: dial tcp 10.244.0.56:9092: connect: connection refused
+98m         Normal    Killing             pod/kafka-0                                Stopping container kafka
+98m         Normal    Scheduled           pod/kafka-0                                Successfully assigned banking-a4/kafka-0 to minikube
+98m         Normal    Pulled              pod/kafka-0                                Container image "bank-kafka:3.9.1" already present on machine and can be accessed by the pod
+98m         Normal    Started             pod/kafka-0                                Container started
+98m         Normal    Created             pod/kafka-0                                Container created
+98m         Warning   Unhealthy           pod/kafka-0                                Startup probe failed: dial tcp 10.244.0.57:9092: connect: connection refused
+69m         Normal    SuccessfulCreate    job/kafka-topic-init                       Created pod: kafka-topic-init-q87sm
+69m         Normal    Scheduled           pod/kafka-topic-init-q87sm                 Successfully assigned banking-a4/kafka-topic-init-q87sm to minikube
+69m         Normal    SuccessfulDelete    statefulset/postgres                       Delete Pod postgres-0 in StatefulSet postgres successful
+69m         Normal    Killing             pod/postgres-0                             Stopping container postgres
+69m         Normal    Pulled              pod/kafka-topic-init-q87sm                 Container image "bank-kafka:3.9.1" already present on machine and can be accessed by the pod
+69m         Normal    Started             pod/kafka-topic-init-q87sm                 Container started
+69m         Normal    SuccessfulDelete    statefulset/kafka                          Delete Pod kafka-2 in StatefulSet kafka successful
+69m         Normal    Created             pod/kafka-topic-init-q87sm                 Container created
+69m         Warning   Unhealthy           pod/postgres-0                             Readiness probe errored and resulted in unknown state: rpc error: code = Unknown desc = failed to exec in container: container is in CONTAINER_EXITED state
+69m         Normal    Killing             pod/kafka-2                                Stopping container kafka
+69m         Normal    SuccessfulCreate    replicaset/producer-6d6548fbb8             Created pod: producer-6d6548fbb8-8bc5c
+69m         Normal    Scheduled           pod/producer-6d6548fbb8-8bc5c              Successfully assigned banking-a4/producer-6d6548fbb8-8bc5c to minikube
+69m         Normal    SuccessfulCreate    statefulset/postgres                       Create Pod postgres-0 in StatefulSet postgres successful
+69m         Normal    ScalingReplicaSet   deployment/producer                        Scaled up replica set producer-6d6548fbb8 from 0 to 1
+69m         Normal    Scheduled           pod/postgres-0                             Successfully assigned banking-a4/postgres-0 to minikube
+69m         Normal    Pulled              pod/producer-6d6548fbb8-8bc5c              Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+69m         Normal    SuccessfulCreate    replicaset/analytics-consumer-645894d686   Created pod: analytics-consumer-645894d686-4k2q6
+69m         Normal    Created             pod/producer-6d6548fbb8-8bc5c              Container created
+69m         Normal    Scheduled           pod/analytics-consumer-645894d686-4k2q6    Successfully assigned banking-a4/analytics-consumer-645894d686-4k2q6 to minikube
+69m         Normal    ScalingReplicaSet   deployment/analytics-consumer              Scaled up replica set analytics-consumer-645894d686 from 0 to 1
+69m         Normal    Pulled              pod/postgres-0                             Container image "postgres:16.6-alpine" already present on machine and can be accessed by the pod
+69m         Normal    Created             pod/postgres-0                             Container created
+69m         Normal    SuccessfulCreate    replicaset/fraud-consumer-6d74fdcdcc       Created pod: fraud-consumer-6d74fdcdcc-g9z4d
+69m         Normal    Started             pod/producer-6d6548fbb8-8bc5c              Container started
+69m         Normal    Scheduled           pod/fraud-consumer-6d74fdcdcc-g9z4d        Successfully assigned banking-a4/fraud-consumer-6d74fdcdcc-g9z4d to minikube
+69m         Normal    ScalingReplicaSet   deployment/fraud-consumer                  Scaled up replica set fraud-consumer-6d74fdcdcc from 0 to 1
+69m         Normal    Created             pod/analytics-consumer-645894d686-4k2q6    Container created
+69m         Normal    Pulled              pod/analytics-consumer-645894d686-4k2q6    Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+69m         Normal    Started             pod/postgres-0                             Container started
+69m         Normal    Pulled              pod/fraud-consumer-6d74fdcdcc-g9z4d        Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+69m         Normal    Started             pod/analytics-consumer-645894d686-4k2q6    Container started
+69m         Normal    Created             pod/fraud-consumer-6d74fdcdcc-g9z4d        Container created
+69m         Normal    Started             pod/fraud-consumer-6d74fdcdcc-g9z4d        Container started
+69m         Normal    SuccessfulCreate    statefulset/kafka                          Create Pod kafka-2 in StatefulSet kafka successful
+69m         Normal    Scheduled           pod/kafka-2                                Successfully assigned banking-a4/kafka-2 to minikube
+69m         Normal    Pulled              pod/kafka-2                                Container image "bank-kafka:3.9.1" already present on machine and can be accessed by the pod
+69m         Warning   Unhealthy           pod/analytics-consumer-645894d686-4k2q6    Readiness probe failed: Get "http://10.244.0.61:8080/ready": dial tcp 10.244.0.61:8080: connect: connection refused
+69m         Warning   Unhealthy           pod/fraud-consumer-6d74fdcdcc-g9z4d        Readiness probe failed: Get "http://10.244.0.62:8080/ready": dial tcp 10.244.0.62:8080: connect: connection refused
+69m         Normal    Started             pod/kafka-2                                Container started
+69m         Normal    Created             pod/kafka-2                                Container created
+69m         Warning   Unhealthy           pod/producer-6d6548fbb8-8bc5c              Readiness probe failed: Get "http://10.244.0.59:8000/ready": dial tcp 10.244.0.59:8000: connect: connection refused
+68m         Normal    SuccessfulCreate    replicaset/analytics-consumer-645894d686   Created pod: analytics-consumer-645894d686-rldwj
+68m         Normal    ScalingReplicaSet   deployment/fraud-consumer                  Scaled down replica set fraud-consumer-687f947b9c from 2 to 1
+68m         Normal    SuccessfulDelete    replicaset/analytics-consumer-7dc8848569   Deleted pod: analytics-consumer-7dc8848569-lz5zt
+68m         Normal    Killing             pod/fraud-consumer-687f947b9c-d7x28        Stopping container fraud-consumer
+68m         Normal    Killing             pod/analytics-consumer-7dc8848569-lz5zt    Stopping container analytics-consumer
+68m         Normal    SuccessfulDelete    replicaset/fraud-consumer-687f947b9c       Deleted pod: fraud-consumer-687f947b9c-d7x28
+68m         Normal    ScalingReplicaSet   deployment/analytics-consumer              Scaled down replica set analytics-consumer-7dc8848569 from 2 to 1
+68m         Normal    Scheduled           pod/analytics-consumer-645894d686-rldwj    Successfully assigned banking-a4/analytics-consumer-645894d686-rldwj to minikube
+68m         Normal    ScalingReplicaSet   deployment/analytics-consumer              Scaled up replica set analytics-consumer-645894d686 from 1 to 2
+68m         Normal    ScalingReplicaSet   deployment/fraud-consumer                  Scaled up replica set fraud-consumer-6d74fdcdcc from 1 to 2
+68m         Normal    Scheduled           pod/fraud-consumer-6d74fdcdcc-5s9jt        Successfully assigned banking-a4/fraud-consumer-6d74fdcdcc-5s9jt to minikube
+68m         Normal    SuccessfulCreate    replicaset/fraud-consumer-6d74fdcdcc       Created pod: fraud-consumer-6d74fdcdcc-5s9jt
+68m         Normal    Pulled              pod/analytics-consumer-645894d686-rldwj    Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+68m         Normal    Created             pod/fraud-consumer-6d74fdcdcc-5s9jt        Container created
+68m         Warning   Unhealthy           pod/fraud-consumer-687f947b9c-d7x28        Readiness probe failed: Get "http://10.244.0.52:8080/ready": read tcp 10.244.0.1:36154->10.244.0.52:8080: read: connection reset by peer
+68m         Normal    Created             pod/analytics-consumer-645894d686-rldwj    Container created
+68m         Normal    Pulled              pod/fraud-consumer-6d74fdcdcc-5s9jt        Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+68m         Normal    Started             pod/fraud-consumer-6d74fdcdcc-5s9jt        Container started
+68m         Normal    Started             pod/analytics-consumer-645894d686-rldwj    Container started
+68m         Normal    Killing             pod/producer-879984458-qwp4x               Stopping container producer
+68m         Normal    ScalingReplicaSet   deployment/producer                        Scaled down replica set producer-879984458 from 1 to 0
+68m         Normal    SuccessfulDelete    replicaset/producer-879984458              Deleted pod: producer-879984458-qwp4x
+68m         Warning   Unhealthy           pod/producer-879984458-qwp4x               Readiness probe failed: Get "http://10.244.0.50:8000/ready": dial tcp 10.244.0.50:8000: connect: connection refused
+68m         Warning   Unhealthy           pod/fraud-consumer-6d74fdcdcc-5s9jt        Readiness probe failed: Get "http://10.244.0.65:8080/ready": dial tcp 10.244.0.65:8080: connect: connection refused
+68m         Warning   Unhealthy           pod/analytics-consumer-645894d686-rldwj    Readiness probe failed: Get "http://10.244.0.64:8080/ready": dial tcp 10.244.0.64:8080: connect: connection refused
+68m         Normal    Killing             pod/fraud-consumer-687f947b9c-sfpbv        Stopping container fraud-consumer
+68m         Normal    Killing             pod/analytics-consumer-7dc8848569-4vb4l    Stopping container analytics-consumer
+68m         Normal    SuccessfulDelete    replicaset/analytics-consumer-7dc8848569   Deleted pod: analytics-consumer-7dc8848569-4vb4l
+68m         Normal    ScalingReplicaSet   deployment/fraud-consumer                  Scaled down replica set fraud-consumer-687f947b9c from 1 to 0
+68m         Normal    ScalingReplicaSet   deployment/analytics-consumer              Scaled down replica set analytics-consumer-7dc8848569 from 1 to 0
+68m         Normal    SuccessfulDelete    replicaset/fraud-consumer-687f947b9c       Deleted pod: fraud-consumer-687f947b9c-sfpbv
+68m         Warning   Unhealthy           pod/kafka-2                                Startup probe failed: dial tcp 10.244.0.63:9092: connect: connection refused
+68m         Normal    Completed           job/kafka-topic-init                       Job completed
+68m         Normal    SuccessfulDelete    statefulset/kafka                          Delete Pod kafka-1 in StatefulSet kafka successful
+68m         Normal    Killing             pod/kafka-1                                Stopping container kafka
+68m         Normal    SuccessfulCreate    statefulset/kafka                          Create Pod kafka-1 in StatefulSet kafka successful
+68m         Normal    Created             pod/kafka-1                                Container created
+68m         Normal    Started             pod/kafka-1                                Container started
+68m         Normal    Scheduled           pod/kafka-1                                Successfully assigned banking-a4/kafka-1 to minikube
+68m         Normal    Pulled              pod/kafka-1                                Container image "bank-kafka:3.9.1" already present on machine and can be accessed by the pod
+67m         Warning   Unhealthy           pod/kafka-1                                Startup probe failed: dial tcp 10.244.0.66:9092: connect: connection refused
+67m         Normal    SuccessfulDelete    statefulset/kafka                          Delete Pod kafka-0 in StatefulSet kafka successful
+67m         Normal    Killing             pod/kafka-0                                Stopping container kafka
+67m         Normal    Scheduled           pod/kafka-0                                Successfully assigned banking-a4/kafka-0 to minikube
+67m         Normal    SuccessfulCreate    statefulset/kafka                          Create Pod kafka-0 in StatefulSet kafka successful
+67m         Normal    Started             pod/kafka-0                                Container started
+67m         Normal    Pulled              pod/kafka-0                                Container image "bank-kafka:3.9.1" already present on machine and can be accessed by the pod
+67m         Normal    Created             pod/kafka-0                                Container created
+67m         Warning   Unhealthy           pod/kafka-0                                Startup probe failed: dial tcp 10.244.0.67:9092: connect: connection refused
+55m         Normal    SandboxChanged      pod/analytics-consumer-645894d686-4k2q6    Pod sandbox changed, it will be killed and re-created.
+55m         Normal    SandboxChanged      pod/analytics-consumer-645894d686-rldwj    Pod sandbox changed, it will be killed and re-created.
+55m         Normal    SandboxChanged      pod/fraud-consumer-6d74fdcdcc-g9z4d        Pod sandbox changed, it will be killed and re-created.
+55m         Normal    SandboxChanged      pod/kafka-2                                Pod sandbox changed, it will be killed and re-created.
+55m         Normal    SandboxChanged      pod/producer-6d6548fbb8-8bc5c              Pod sandbox changed, it will be killed and re-created.
+55m         Normal    SandboxChanged      pod/fraud-consumer-6d74fdcdcc-5s9jt        Pod sandbox changed, it will be killed and re-created.
+55m         Normal    SandboxChanged      pod/kafka-0                                Pod sandbox changed, it will be killed and re-created.
+55m         Normal    SandboxChanged      pod/kafka-1                                Pod sandbox changed, it will be killed and re-created.
+55m         Normal    SandboxChanged      pod/postgres-0                             Pod sandbox changed, it will be killed and re-created.
+55m         Normal    Pulled              pod/kafka-0                                Container image "bank-kafka:3.9.1" already present on machine and can be accessed by the pod
+55m         Normal    Pulled              pod/kafka-1                                Container image "bank-kafka:3.9.1" already present on machine and can be accessed by the pod
+55m         Normal    Pulled              pod/analytics-consumer-645894d686-4k2q6    Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+55m         Normal    Pulled              pod/kafka-2                                Container image "bank-kafka:3.9.1" already present on machine and can be accessed by the pod
+55m         Normal    Pulled              pod/fraud-consumer-6d74fdcdcc-g9z4d        Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+55m         Normal    Pulled              pod/producer-6d6548fbb8-8bc5c              Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+55m         Normal    Pulled              pod/fraud-consumer-6d74fdcdcc-5s9jt        Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+55m         Normal    Pulled              pod/postgres-0                             Container image "postgres:16.6-alpine" already present on machine and can be accessed by the pod
+55m         Normal    Created             pod/kafka-0                                Container created
+55m         Normal    Pulled              pod/analytics-consumer-645894d686-rldwj    Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+55m         Normal    Created             pod/kafka-1                                Container created
+55m         Normal    Created             pod/kafka-2                                Container created
+55m         Normal    Started             pod/kafka-0                                Container started
+55m         Normal    Created             pod/producer-6d6548fbb8-8bc5c              Container created
+55m         Normal    Created             pod/fraud-consumer-6d74fdcdcc-g9z4d        Container created
+55m         Normal    Created             pod/analytics-consumer-645894d686-4k2q6    Container created
+55m         Normal    Created             pod/postgres-0                             Container created
+55m         Normal    Created             pod/fraud-consumer-6d74fdcdcc-5s9jt        Container created
+55m         Normal    Started             pod/producer-6d6548fbb8-8bc5c              Container started
+55m         Normal    Started             pod/kafka-1                                Container started
+55m         Normal    Started             pod/fraud-consumer-6d74fdcdcc-5s9jt        Container started
+55m         Normal    Started             pod/fraud-consumer-6d74fdcdcc-g9z4d        Container started
+55m         Normal    Created             pod/analytics-consumer-645894d686-rldwj    Container created
+55m         Normal    Started             pod/kafka-2                                Container started
+55m         Normal    Started             pod/postgres-0                             Container started
+55m         Normal    Started             pod/analytics-consumer-645894d686-rldwj    Container started
+55m         Normal    Started             pod/analytics-consumer-645894d686-4k2q6    Container started
+55m         Warning   Unhealthy           pod/fraud-consumer-6d74fdcdcc-5s9jt        Readiness probe failed: Get "http://10.244.0.19:8080/ready": dial tcp 10.244.0.19:8080: connect: connection refused
+55m         Warning   Unhealthy           pod/analytics-consumer-645894d686-4k2q6    Readiness probe failed: Get "http://10.244.0.23:8080/ready": dial tcp 10.244.0.23:8080: connect: connection refused
+55m         Warning   Unhealthy           pod/producer-6d6548fbb8-8bc5c              Readiness probe failed: Get "http://10.244.0.14:8000/ready": dial tcp 10.244.0.14:8000: connect: connection refused
+54m         Warning   Unhealthy           pod/kafka-2                                Startup probe failed: dial tcp 10.244.0.25:9092: connect: connection refused
+54m         Warning   Unhealthy           pod/kafka-1                                Startup probe failed: dial tcp 10.244.0.13:9092: connect: connection refused
+54m         Warning   Unhealthy           pod/kafka-0                                Startup probe failed: dial tcp 10.244.0.7:9092: connect: connection refused
+54m         Warning   Unhealthy           pod/producer-6d6548fbb8-8bc5c              Readiness probe failed: Get "http://10.244.0.14:8000/ready": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+54m         Warning   Unhealthy           pod/analytics-consumer-645894d686-rldwj    Readiness probe failed: HTTP probe failed with statuscode: 503
+53m         Warning   Unhealthy           pod/fraud-consumer-6d74fdcdcc-g9z4d        Readiness probe failed: HTTP probe failed with statuscode: 503
+53m         Warning   Unhealthy           pod/fraud-consumer-6d74fdcdcc-5s9jt        Readiness probe failed: HTTP probe failed with statuscode: 503
+53m         Warning   Unhealthy           pod/analytics-consumer-645894d686-4k2q6    Readiness probe failed: HTTP probe failed with statuscode: 503
+50m         Normal    SuccessfulCreate    job/kafka-topic-init                       Created pod: kafka-topic-init-q2rsb
+50m         Normal    Created             pod/kafka-topic-init-q2rsb                 Container created
+50m         Normal    Pulled              pod/kafka-topic-init-q2rsb                 Container image "bank-kafka:3.9.1" already present on machine and can be accessed by the pod
+50m         Normal    Killing             pod/postgres-0                             Stopping container postgres
+50m         Normal    SuccessfulDelete    statefulset/postgres                       Delete Pod postgres-0 in StatefulSet postgres successful
+50m         Normal    Started             pod/kafka-topic-init-q2rsb                 Container started
+50m         Normal    Killing             pod/kafka-2                                Stopping container kafka
+50m         Normal    SuccessfulCreate    replicaset/producer-6dcb44bd6d             Created pod: producer-6dcb44bd6d-sxthp
+50m         Normal    ScalingReplicaSet   deployment/producer                        Scaled up replica set producer-6dcb44bd6d from 0 to 1
+50m         Normal    SuccessfulCreate    replicaset/analytics-consumer-66bc5fbd97   Created pod: analytics-consumer-66bc5fbd97-vpq7c
+50m         Normal    SuccessfulCreate    statefulset/postgres                       Create Pod postgres-0 in StatefulSet postgres successful
+50m         Normal    ScalingReplicaSet   deployment/analytics-consumer              Scaled up replica set analytics-consumer-66bc5fbd97 from 0 to 1
+50m         Normal    Pulled              pod/producer-6dcb44bd6d-sxthp              Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+50m         Normal    Started             pod/producer-6dcb44bd6d-sxthp              Container started
+50m         Normal    Created             pod/producer-6dcb44bd6d-sxthp              Container created
+50m         Normal    ScalingReplicaSet   deployment/fraud-consumer                  Scaled up replica set fraud-consumer-7d5bbd55c8 from 0 to 1
+50m         Normal    Created             pod/analytics-consumer-66bc5fbd97-vpq7c    Container created
+50m         Normal    Pulled              pod/postgres-0                             Container image "postgres:16.6-alpine" already present on machine and can be accessed by the pod
+50m         Normal    Created             pod/postgres-0                             Container created
+50m         Normal    Pulled              pod/analytics-consumer-66bc5fbd97-vpq7c    Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+50m         Normal    SuccessfulCreate    replicaset/fraud-consumer-7d5bbd55c8       Created pod: fraud-consumer-7d5bbd55c8-qbpmt
+50m         Normal    Started             pod/analytics-consumer-66bc5fbd97-vpq7c    Container started
+50m         Normal    Started             pod/postgres-0                             Container started
+50m         Normal    Created             pod/fraud-consumer-7d5bbd55c8-qbpmt        Container created
+50m         Normal    Pulled              pod/fraud-consumer-7d5bbd55c8-qbpmt        Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+50m         Normal    Started             pod/fraud-consumer-7d5bbd55c8-qbpmt        Container started
+50m         Warning   Unhealthy           pod/producer-6dcb44bd6d-sxthp              Readiness probe failed: Get "http://10.244.0.49:8000/ready": dial tcp 10.244.0.49:8000: connect: connection refused
+50m         Warning   Unhealthy           pod/analytics-consumer-66bc5fbd97-vpq7c    Readiness probe failed: Get "http://10.244.0.51:8080/ready": dial tcp 10.244.0.51:8080: connect: connection refused
+50m         Normal    Started             pod/kafka-2                                Container started
+50m         Warning   Unhealthy           pod/fraud-consumer-7d5bbd55c8-qbpmt        Readiness probe failed: Get "http://10.244.0.52:8080/ready": dial tcp 10.244.0.52:8080: connect: connection refused
+50m         Normal    Pulled              pod/kafka-2                                Container image "bank-kafka:3.9.1" already present on machine and can be accessed by the pod
+50m         Normal    Created             pod/kafka-2                                Container created
+49m         Normal    ScalingReplicaSet   deployment/analytics-consumer              Scaled down replica set analytics-consumer-645894d686 from 2 to 1
+49m         Normal    Killing             pod/analytics-consumer-645894d686-4k2q6    Stopping container analytics-consumer
+49m         Normal    SuccessfulDelete    replicaset/producer-6d6548fbb8             Deleted pod: producer-6d6548fbb8-8bc5c
+49m         Normal    Created             pod/analytics-consumer-66bc5fbd97-tkclf    Container created
+49m         Normal    ScalingReplicaSet   deployment/analytics-consumer              Scaled up replica set analytics-consumer-66bc5fbd97 from 1 to 2
+49m         Normal    Pulled              pod/analytics-consumer-66bc5fbd97-tkclf    Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+49m         Normal    SuccessfulDelete    replicaset/analytics-consumer-645894d686   Deleted pod: analytics-consumer-645894d686-4k2q6
+49m         Normal    SuccessfulCreate    replicaset/analytics-consumer-66bc5fbd97   Created pod: analytics-consumer-66bc5fbd97-tkclf
+49m         Normal    Killing             pod/producer-6d6548fbb8-8bc5c              Stopping container producer
+49m         Normal    ScalingReplicaSet   deployment/producer                        Scaled down replica set producer-6d6548fbb8 from 1 to 0
+49m         Normal    SuccessfulCreate    replicaset/fraud-consumer-7d5bbd55c8       Created pod: fraud-consumer-7d5bbd55c8-mzpvn
+49m         Normal    Started             pod/analytics-consumer-66bc5fbd97-tkclf    Container started
+49m         Normal    ScalingReplicaSet   deployment/fraud-consumer                  Scaled down replica set fraud-consumer-6d74fdcdcc from 2 to 1
+49m         Normal    Killing             pod/fraud-consumer-6d74fdcdcc-5s9jt        Stopping container fraud-consumer
+49m         Normal    SuccessfulDelete    replicaset/fraud-consumer-6d74fdcdcc       Deleted pod: fraud-consumer-6d74fdcdcc-5s9jt
+49m         Normal    ScalingReplicaSet   deployment/fraud-consumer                  Scaled up replica set fraud-consumer-7d5bbd55c8 from 1 to 2
+49m         Normal    Pulled              pod/fraud-consumer-7d5bbd55c8-mzpvn        Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+49m         Normal    Created             pod/fraud-consumer-7d5bbd55c8-mzpvn        Container created
+49m         Normal    Started             pod/fraud-consumer-7d5bbd55c8-mzpvn        Container started
+49m         Warning   Unhealthy           pod/analytics-consumer-66bc5fbd97-tkclf    Readiness probe failed: Get "http://10.244.0.54:8080/ready": dial tcp 10.244.0.54:8080: connect: connection refused
+49m         Warning   Unhealthy           pod/fraud-consumer-7d5bbd55c8-mzpvn        Readiness probe failed: HTTP probe failed with statuscode: 503
+49m         Normal    Killing             pod/analytics-consumer-645894d686-rldwj    Stopping container analytics-consumer
+49m         Normal    SuccessfulDelete    replicaset/analytics-consumer-645894d686   Deleted pod: analytics-consumer-645894d686-rldwj
+49m         Normal    ScalingReplicaSet   deployment/analytics-consumer              Scaled down replica set analytics-consumer-645894d686 from 1 to 0
+49m         Warning   Unhealthy           pod/analytics-consumer-645894d686-rldwj    Readiness probe failed: Get "http://10.244.0.21:8080/ready": dial tcp 10.244.0.21:8080: connect: connection refused
+49m         Normal    ScalingReplicaSet   deployment/fraud-consumer                  Scaled down replica set fraud-consumer-6d74fdcdcc from 1 to 0
+49m         Normal    Killing             pod/fraud-consumer-6d74fdcdcc-g9z4d        Stopping container fraud-consumer
+49m         Normal    SuccessfulDelete    replicaset/fraud-consumer-6d74fdcdcc       Deleted pod: fraud-consumer-6d74fdcdcc-g9z4d
+49m         Warning   Unhealthy           pod/fraud-consumer-6d74fdcdcc-g9z4d        Readiness probe failed: Get "http://10.244.0.16:8080/ready": dial tcp 10.244.0.16:8080: connect: connection refused
+49m         Warning   Unhealthy           pod/kafka-2                                Startup probe failed: dial tcp 10.244.0.53:9092: connect: connection refused
+49m         Normal    SuccessfulDelete    statefulset/kafka                          Delete Pod kafka-1 in StatefulSet kafka successful
+49m         Normal    Killing             pod/kafka-1                                Stopping container kafka
+49m         Normal    Completed           job/kafka-topic-init                       Job completed
+49m         Normal    SuccessfulCreate    statefulset/kafka                          Create Pod kafka-1 in StatefulSet kafka successful
+49m         Normal    Pulled              pod/kafka-1                                Container image "bank-kafka:3.9.1" already present on machine and can be accessed by the pod
+49m         Normal    Started             pod/kafka-1                                Container started
+49m         Normal    Created             pod/kafka-1                                Container created
+48m         Warning   Unhealthy           pod/kafka-1                                Startup probe failed: dial tcp 10.244.0.56:9092: connect: connection refused
+48m         Normal    Killing             pod/kafka-0                                Stopping container kafka
+48m         Normal    SuccessfulDelete    statefulset/kafka                          Delete Pod kafka-0 in StatefulSet kafka successful
+48m         Warning   Unhealthy           pod/kafka-0                                Readiness probe failed: dial tcp 10.244.0.7:9092: connect: connection refused
+48m         Normal    Started             pod/kafka-0                                Container started
+48m         Normal    SuccessfulCreate    statefulset/kafka                          Create Pod kafka-0 in StatefulSet kafka successful
+48m         Normal    Created             pod/kafka-0                                Container created
+48m         Normal    Pulled              pod/kafka-0                                Container image "bank-kafka:3.9.1" already present on machine and can be accessed by the pod
+48m         Warning   Unhealthy           pod/kafka-0                                Startup probe failed: dial tcp 10.244.0.57:9092: connect: connection refused
+39m         Normal    Killing             pod/analytics-consumer-66bc5fbd97-tkclf    Stopping container analytics-consumer
+39m         Normal    SuccessfulCreate    replicaset/analytics-consumer-66bc5fbd97   Created pod: analytics-consumer-66bc5fbd97-l5vq5
+39m         Normal    Created             pod/analytics-consumer-66bc5fbd97-l5vq5    Container created
+39m         Normal    Pulled              pod/analytics-consumer-66bc5fbd97-l5vq5    Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+39m         Normal    Started             pod/analytics-consumer-66bc5fbd97-l5vq5    Container started
+38m         Warning   Unhealthy           pod/analytics-consumer-66bc5fbd97-l5vq5    Readiness probe failed: Get "http://10.244.0.58:8080/ready": dial tcp 10.244.0.58:8080: connect: connection refused
+29m         Normal    SuccessfulDelete    replicaset/analytics-consumer-66bc5fbd97   Deleted pod: analytics-consumer-66bc5fbd97-l5vq5
+29m         Normal    Killing             pod/analytics-consumer-66bc5fbd97-vpq7c    Stopping container analytics-consumer
+29m         Normal    SuccessfulDelete    replicaset/analytics-consumer-66bc5fbd97   Deleted pod: analytics-consumer-66bc5fbd97-vpq7c
+29m         Normal    Killing             pod/analytics-consumer-66bc5fbd97-l5vq5    Stopping container analytics-consumer
+29m         Normal    SuccessfulCreate    replicaset/analytics-consumer-66bc5fbd97   Created pod: analytics-consumer-66bc5fbd97-cdrvd
+29m         Normal    SuccessfulCreate    replicaset/analytics-consumer-66bc5fbd97   Created pod: analytics-consumer-66bc5fbd97-88qh9
+29m         Normal    Started             pod/analytics-consumer-66bc5fbd97-88qh9    Container started
+29m         Normal    Created             pod/analytics-consumer-66bc5fbd97-cdrvd    Container created
+29m         Normal    Created             pod/analytics-consumer-66bc5fbd97-88qh9    Container created
+29m         Normal    Pulled              pod/analytics-consumer-66bc5fbd97-cdrvd    Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+29m         Normal    Pulled              pod/analytics-consumer-66bc5fbd97-88qh9    Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+29m         Normal    Started             pod/analytics-consumer-66bc5fbd97-cdrvd    Container started
+29m         Warning   Unhealthy           pod/analytics-consumer-66bc5fbd97-88qh9    Readiness probe failed: HTTP probe failed with statuscode: 503
+22m         Normal    Killing             pod/kafka-2                                Stopping container kafka
+21m         Normal    Started             pod/kafka-2                                Container started
+21m         Normal    Pulled              pod/kafka-2                                Container image "bank-kafka:3.9.1" already present on machine and can be accessed by the pod
+21m         Normal    Created             pod/kafka-2                                Container created
+21m         Warning   Unhealthy           pod/kafka-2                                Startup probe failed: dial tcp 10.244.0.61:9092: connect: connection refused
+14m         Normal    SuccessfulCreate    replicaset/analytics-consumer-66bc5fbd97   Created pod: analytics-consumer-66bc5fbd97-4ljd9
+14m         Normal    Killing             pod/analytics-consumer-66bc5fbd97-88qh9    Stopping container analytics-consumer
+14m         Normal    Pulled              pod/analytics-consumer-66bc5fbd97-4ljd9    Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+14m         Normal    Created             pod/analytics-consumer-66bc5fbd97-4ljd9    Container created
+14m         Normal    Started             pod/analytics-consumer-66bc5fbd97-4ljd9    Container started
+14m         Warning   Unhealthy           pod/analytics-consumer-66bc5fbd97-4ljd9    Readiness probe failed: Get "http://10.244.0.62:8080/ready": dial tcp 10.244.0.62:8080: connect: connection refused
+5m56s       Normal    Killing             pod/analytics-consumer-66bc5fbd97-4ljd9    Stopping container analytics-consumer
+5m56s       Normal    SuccessfulDelete    replicaset/analytics-consumer-66bc5fbd97   Deleted pod: analytics-consumer-66bc5fbd97-4ljd9
+5m56s       Normal    ScalingReplicaSet   deployment/analytics-consumer              Scaled down replica set analytics-consumer-66bc5fbd97 from 2 to 0
+5m56s       Normal    Killing             pod/analytics-consumer-66bc5fbd97-cdrvd    Stopping container analytics-consumer
+5m56s       Normal    SuccessfulDelete    replicaset/analytics-consumer-66bc5fbd97   Deleted pod: analytics-consumer-66bc5fbd97-cdrvd
+5m36s       Normal    SuccessfulCreate    replicaset/analytics-consumer-66bc5fbd97   Created pod: analytics-consumer-66bc5fbd97-t2mgm
+5m36s       Normal    SuccessfulCreate    replicaset/analytics-consumer-66bc5fbd97   Created pod: analytics-consumer-66bc5fbd97-kq6p9
+5m36s       Normal    ScalingReplicaSet   deployment/analytics-consumer              Scaled up replica set analytics-consumer-66bc5fbd97 from 0 to 2
+5m35s       Normal    Created             pod/analytics-consumer-66bc5fbd97-kq6p9    Container created
+5m35s       Normal    Pulled              pod/analytics-consumer-66bc5fbd97-t2mgm    Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+5m35s       Normal    Started             pod/analytics-consumer-66bc5fbd97-t2mgm    Container started
+5m35s       Normal    Pulled              pod/analytics-consumer-66bc5fbd97-kq6p9    Container image "bank-event-app:1.0" already present on machine and can be accessed by the pod
+5m35s       Normal    Started             pod/analytics-consumer-66bc5fbd97-kq6p9    Container started
+5m35s       Normal    Created             pod/analytics-consumer-66bc5fbd97-t2mgm    Container created
+101s        Normal    Killing             pod/kafka-2                                Stopping container kafka
+101s        Normal    SuccessfulDelete    statefulset/kafka                          Delete Pod kafka-2 in StatefulSet kafka successful
+60s         Normal    SuccessfulCreate    statefulset/kafka                          Create Pod kafka-2 in StatefulSet kafka successful
+59s         Normal    Created             pod/kafka-2                                Container created
+59s         Normal    Started             pod/kafka-2                                Container started
+59s         Normal    Pulled              pod/kafka-2                                Container image "bank-kafka:3.9.1" already present on machine and can be accessed by the pod
+40s         Warning   Unhealthy           pod/kafka-2                                Startup probe failed: dial tcp 10.244.0.65:9092: connect: connection refused

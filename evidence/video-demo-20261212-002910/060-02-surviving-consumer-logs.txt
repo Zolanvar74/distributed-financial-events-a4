@@ -1,0 +1,537 @@
+COMMAND:
+minikube kubectl -- -n banking-a4 logs analytics-consumer-74855c8695-zbwg6 --since=20m --tail=1500
+
+OUTPUT:
+2026-12-11 20:49:39,896 INFO kafka.client Closing idle connection coordinator-1, last active 540000 ms ago
+2026-12-11 20:49:39,897 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.2.15, node_id=coordinator-1 host=kafka-0.kafka-headless.banking-a4.svc.cluster.local:9092 <connected> [IPv4 ('10.244.0.57', 9092)]>: Closing connection. 
+2026-12-11 21:00:07,736 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-e436183ee1124d148bbd67860de81df1 account_id=ACC-LOAD-1 partition=1 offset=1334 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:07,994 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1334
+2026-12-11 21:00:08,088 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-9e6722cd86534589b745a322545d99bf account_id=ACC-LOAD-2 partition=1 offset=1335 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:08,170 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1335
+2026-12-11 21:00:08,236 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-5468eae1274248da823ec96e4f23cc9d account_id=ACC-LOAD-4 partition=0 offset=330 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:08,309 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=330
+2026-12-11 21:00:08,412 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-dd465bb04b9640eab10a8e72ea47e569 account_id=ACC-LOAD-5 partition=1 offset=1336 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:08,479 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1336
+2026-12-11 21:00:08,525 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-8db5f6ebf5a84e73961bc96986d198e8 account_id=ACC-LOAD-6 partition=1 offset=1337 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:08,574 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1337
+2026-12-11 21:00:08,614 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-f12f1773e00746ecbbe774753539f191 account_id=ACC-LOAD-1 partition=1 offset=1338 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:08,672 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1338
+2026-12-11 21:00:08,717 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-8f9826eea681456ab7cfbba2b7d14c9f account_id=ACC-LOAD-2 partition=1 offset=1339 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:08,725 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1339
+2026-12-11 21:00:08,758 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-0635cb2b33444c09b7763e78df36d7bf account_id=ACC-LOAD-4 partition=0 offset=331 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:08,779 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=331
+2026-12-11 21:00:08,811 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-57a62bc7b69143348ca7de7f122f8398 account_id=ACC-LOAD-5 partition=1 offset=1340 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:08,872 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1340
+2026-12-11 21:00:08,901 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-136cdc68670b4bb9ae92b110c64d13cf account_id=ACC-LOAD-6 partition=1 offset=1341 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:08,910 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1341
+2026-12-11 21:00:08,996 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-d846b7bb0ac240ae8228e9c4610c9ef0 account_id=ACC-LOAD-1 partition=1 offset=1342 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:09,003 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1342
+2026-12-11 21:00:09,041 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-f4e8e1236b504fddb35076972d21916e account_id=ACC-LOAD-2 partition=1 offset=1343 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:09,076 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1343
+2026-12-11 21:00:09,133 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-3c0193fb83a24788902473bdce5e6722 account_id=ACC-LOAD-4 partition=0 offset=332 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:09,175 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=332
+2026-12-11 21:00:09,215 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-7321aabb2a7c4720b47e3ab7b440125a account_id=ACC-LOAD-5 partition=1 offset=1344 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:09,224 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1344
+2026-12-11 21:00:09,294 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-ba12894ce1294cc2a9f15662512e2d71 account_id=ACC-LOAD-6 partition=1 offset=1345 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:09,302 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1345
+2026-12-11 21:00:09,350 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-46ba22ce0d4a40a295ab278ce515fded account_id=ACC-LOAD-1 partition=1 offset=1346 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:09,372 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1346
+2026-12-11 21:00:09,407 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-a565589ab60745b6a41c1c09eb4958dc account_id=ACC-LOAD-2 partition=1 offset=1347 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:09,422 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1347
+2026-12-11 21:00:09,512 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-09bccc3f668b45368079468ad76b6c07 account_id=ACC-LOAD-4 partition=0 offset=333 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:09,520 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=333
+2026-12-11 21:00:09,569 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-cac06a8464fd46048b6cfc1cc3da67df account_id=ACC-LOAD-5 partition=1 offset=1348 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:09,578 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1348
+2026-12-11 21:00:09,624 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-393ef641f55641bf83084191e8f9c611 account_id=ACC-LOAD-6 partition=1 offset=1349 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:09,636 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1349
+2026-12-11 21:00:09,704 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-020103d77e0940629b3012a6fce4ee83 account_id=ACC-LOAD-1 partition=1 offset=1350 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:09,713 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1350
+2026-12-11 21:00:09,754 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-9e6e699585ce46c5ae4624e786d5a9dc account_id=ACC-LOAD-2 partition=1 offset=1351 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:09,772 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1351
+2026-12-11 21:00:09,855 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-36666d2207654f94b125bb931193445d account_id=ACC-LOAD-4 partition=0 offset=334 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:09,873 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=334
+2026-12-11 21:00:09,913 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-b8f83fcc078840298057158282780eda account_id=ACC-LOAD-5 partition=1 offset=1352 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:09,971 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1352
+2026-12-11 21:00:09,997 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-a2cd622f5c0b447f84f2f24c8f3073bf account_id=ACC-LOAD-6 partition=1 offset=1353 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:10,004 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1353
+2026-12-11 21:00:10,045 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-25e4448511a04f10b0f7ee3d57024d27 account_id=ACC-LOAD-1 partition=1 offset=1354 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:10,069 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1354
+2026-12-11 21:00:10,110 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-b5eac308bed447dfadc54e80d2f6fdea account_id=ACC-LOAD-2 partition=1 offset=1355 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:10,119 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1355
+2026-12-11 21:00:10,206 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-65fa5409bd6e4a0a9978c38318aab97d account_id=ACC-LOAD-4 partition=0 offset=335 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:10,219 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=335
+2026-12-11 21:00:10,305 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-e9673e2923bf41a3a0ad493236eee285 account_id=ACC-LOAD-5 partition=1 offset=1356 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:10,312 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1356
+2026-12-11 21:00:10,341 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-566fbed448854d63a95c2dda9af9e733 account_id=ACC-LOAD-6 partition=1 offset=1357 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:10,373 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1357
+2026-12-11 21:00:10,399 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-86db10d0758948b4a6e89021fcb563da account_id=ACC-LOAD-1 partition=1 offset=1358 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:10,405 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1358
+2026-12-11 21:00:10,450 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-b19d003d214a4caaafae16d1fbfa5ea5 account_id=ACC-LOAD-2 partition=1 offset=1359 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:10,472 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1359
+2026-12-11 21:00:10,546 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-c214ad6296da4ade85a41f5c5a41321d account_id=ACC-LOAD-4 partition=0 offset=336 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:10,553 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=336
+2026-12-11 21:00:10,597 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-8fa80fdf41d441e8822f33ca5730b0f6 account_id=ACC-LOAD-5 partition=1 offset=1360 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:10,606 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1360
+2026-12-11 21:00:10,683 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-7ad87a0d81194ec09f3965ef53f8a0e1 account_id=ACC-LOAD-6 partition=1 offset=1361 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:10,699 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1361
+2026-12-11 21:00:10,744 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-db427144bab2491aaae0149b0e87dbbf account_id=ACC-LOAD-1 partition=1 offset=1362 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:10,773 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1362
+2026-12-11 21:00:10,810 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-8a4608bb2d014184a9cdbe3ab49c5ca4 account_id=ACC-LOAD-2 partition=1 offset=1363 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:10,819 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1363
+2026-12-11 21:00:10,916 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-7b22427d38b34a3f892a54a31c8b04b3 account_id=ACC-LOAD-4 partition=0 offset=337 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:10,971 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=337
+2026-12-11 21:00:11,008 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-ecb07955d93845d097fa7929d49c5deb account_id=ACC-LOAD-5 partition=1 offset=1364 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:11,018 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1364
+2026-12-11 21:00:11,054 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-3d6ab3a66d204905a2dbbf97f1b0cee4 account_id=ACC-LOAD-6 partition=1 offset=1365 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:11,075 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1365
+2026-12-11 21:00:11,111 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-56e659e488c24b39a5dea8b3847eef51 account_id=ACC-LOAD-1 partition=1 offset=1366 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:11,121 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1366
+2026-12-11 21:00:11,149 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-a35461afd70e4e64a206ad35788f780c account_id=ACC-LOAD-2 partition=1 offset=1367 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:11,169 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1367
+2026-12-11 21:00:11,310 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-e5a5307c532341eaa6061928e9b5c387 account_id=ACC-LOAD-4 partition=0 offset=338 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:11,374 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=338
+2026-12-11 21:00:11,413 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-8c92a2b5c6b046eaa1ce66439ce81b10 account_id=ACC-LOAD-5 partition=1 offset=1368 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:11,487 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1368
+2026-12-11 21:00:11,518 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-771efcd8e3584ff08ad1d0a14b065b5e account_id=ACC-LOAD-6 partition=1 offset=1369 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:11,575 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1369
+2026-12-11 21:00:11,620 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-ddc5b833c55549d8ac630149599b33cf account_id=ACC-LOAD-1 partition=1 offset=1370 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:11,673 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1370
+2026-12-11 21:00:11,712 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-4754ef088a724eeaafddb9b220498748 account_id=ACC-LOAD-2 partition=1 offset=1371 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:11,721 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1371
+2026-12-11 21:00:11,806 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-c47a0c6dc49b43bdabb0471760484199 account_id=ACC-LOAD-4 partition=0 offset=339 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:11,814 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=339
+2026-12-11 21:00:11,902 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-2743ab729d4745f98c08e9e8126e4011 account_id=ACC-LOAD-5 partition=1 offset=1372 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:11,909 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1372
+2026-12-11 21:00:11,942 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-5e311a0a225741b48a6f883d16c69813 account_id=ACC-LOAD-6 partition=1 offset=1373 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:11,970 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1373
+2026-12-11 21:00:12,002 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-87c8bd2c4ac84f96a672e938a04c3259 account_id=ACC-LOAD-1 partition=1 offset=1374 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:12,010 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1374
+2026-12-11 21:00:12,051 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-4f119d9ad28f49e3ae95d88cf27a25cc account_id=ACC-LOAD-2 partition=1 offset=1375 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:12,069 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1375
+2026-12-11 21:00:12,156 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-657504a678b0427881352d0836415c66 account_id=ACC-LOAD-4 partition=0 offset=340 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:12,169 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=340
+2026-12-11 21:00:12,199 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-4aec8cba4ac94635876a4b430184fa99 account_id=ACC-LOAD-5 partition=1 offset=1376 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:12,206 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1376
+2026-12-11 21:00:12,247 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-602c34504a0145f0a45fb88363825279 account_id=ACC-LOAD-6 partition=1 offset=1377 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:12,258 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1377
+2026-12-11 21:00:12,292 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-48dd6dda669a480d905813a226c7ae0a account_id=ACC-LOAD-1 partition=1 offset=1378 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:12,298 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1378
+2026-12-11 21:00:12,336 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-0380fb3e40d74ad683c642a681fe1173 account_id=ACC-LOAD-2 partition=1 offset=1379 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:12,360 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1379
+2026-12-11 21:00:12,443 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-b4bd6b9aafee4c15b9c3e0842231bcf9 account_id=ACC-LOAD-4 partition=0 offset=341 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:12,451 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=341
+2026-12-11 21:00:12,507 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-b456d88f79054463910a3774b0e50dff account_id=ACC-LOAD-5 partition=1 offset=1380 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:12,515 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1380
+2026-12-11 21:00:12,561 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-73831139513840d78990083b99ef9bf6 account_id=ACC-LOAD-6 partition=1 offset=1381 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:12,572 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1381
+2026-12-11 21:00:12,627 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-041e6baa41934ed3b73e4479ec18dc1e account_id=ACC-LOAD-1 partition=1 offset=1382 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:12,670 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1382
+2026-12-11 21:00:12,703 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-fee0b966ab004f04a2a7848d11406e2f account_id=ACC-LOAD-2 partition=1 offset=1383 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:12,710 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1383
+2026-12-11 21:00:12,897 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-3817e8e8c38f40d8982346c54acb8a43 account_id=ACC-LOAD-4 partition=0 offset=342 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:12,904 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=342
+2026-12-11 21:00:12,967 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-8e52be0c24ac4466a15d735371a20578 account_id=ACC-LOAD-5 partition=1 offset=1384 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:12,974 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1384
+2026-12-11 21:00:13,023 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-6b9efbd77100493290aea21b7c355e09 account_id=ACC-LOAD-6 partition=1 offset=1385 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:13,034 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1385
+2026-12-11 21:00:13,089 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-a04371e17b99401886c037813dd4d1b3 account_id=ACC-LOAD-1 partition=1 offset=1386 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:13,106 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1386
+2026-12-11 21:00:13,200 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-a159840d63a245e7a2cd84829213da05 account_id=ACC-LOAD-2 partition=1 offset=1387 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:13,208 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1387
+2026-12-11 21:00:13,366 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-8ade4ba20e1e4321a8e07bbad5b80df7 account_id=ACC-LOAD-4 partition=0 offset=343 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:13,384 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=343
+2026-12-11 21:00:13,484 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-1310dd9a12304bb4a03ceac0371963e7 account_id=ACC-LOAD-5 partition=1 offset=1388 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:13,494 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1388
+2026-12-11 21:00:13,625 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-c2f6c5c57fd54effa31f2c749afccc19 account_id=ACC-LOAD-6 partition=1 offset=1389 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:13,635 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1389
+2026-12-11 21:00:13,684 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-af96f02f868f4f3386eea06c84bdb6f0 account_id=ACC-LOAD-1 partition=1 offset=1390 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:13,695 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1390
+2026-12-11 21:00:13,742 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-7c0ee38e40f5462a9d01df19d1f876a6 account_id=ACC-LOAD-2 partition=1 offset=1391 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:13,755 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1391
+2026-12-11 21:00:13,850 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-83caf248e7c94646b2c1cc9b93ccad81 account_id=ACC-LOAD-4 partition=0 offset=344 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:13,859 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=344
+2026-12-11 21:00:13,904 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-17de0bfb10bf4e5cbb99420991f7fb81 account_id=ACC-LOAD-5 partition=1 offset=1392 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:13,911 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1392
+2026-12-11 21:00:13,950 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-0b5db8bb66714968931ac5fe7a37f271 account_id=ACC-LOAD-6 partition=1 offset=1393 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:13,965 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1393
+2026-12-11 21:00:14,005 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-5a8222223de747b698f5dcc1a7305f09 account_id=ACC-LOAD-1 partition=1 offset=1394 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:14,013 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1394
+2026-12-11 21:00:14,048 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-620e8198cd844574994168e4a027f172 account_id=ACC-LOAD-2 partition=1 offset=1395 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:14,055 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1395
+2026-12-11 21:00:14,151 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-3f777f62d81445989c7f2cf8740754f1 account_id=ACC-LOAD-4 partition=0 offset=345 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:14,157 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=345
+2026-12-11 21:00:14,192 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-7dbaf14ed0774544be36dbbc08981ee7 account_id=ACC-LOAD-5 partition=1 offset=1396 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:14,200 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1396
+2026-12-11 21:00:14,237 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-539c9686238a4a14a1e09f5e9f5335e1 account_id=ACC-LOAD-6 partition=1 offset=1397 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:14,245 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1397
+2026-12-11 21:00:14,289 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-6db32d92108b4cacb09f34c4f6156f24 account_id=ACC-LOAD-1 partition=1 offset=1398 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:14,297 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1398
+2026-12-11 21:00:14,340 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-95e02b0fa2fa402ebea9c29321a63048 account_id=ACC-LOAD-2 partition=1 offset=1399 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:14,349 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1399
+2026-12-11 21:00:14,438 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-7f994765d2584a4f990e47485ae4fd08 account_id=ACC-LOAD-4 partition=0 offset=346 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:14,447 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=346
+2026-12-11 21:00:14,485 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-a1067d7a794245dfbb552436c368d269 account_id=ACC-LOAD-5 partition=1 offset=1400 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:14,492 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1400
+2026-12-11 21:00:14,538 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-3e403f53618d47edae4b6d5d76cbedab account_id=ACC-LOAD-6 partition=1 offset=1401 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:14,544 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1401
+2026-12-11 21:00:14,584 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-18554c016c5b4d75bb722913da946787 account_id=ACC-LOAD-1 partition=1 offset=1402 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:14,592 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1402
+2026-12-11 21:00:14,650 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-3a3e7556fb0b46308a764ea583d4f5a2 account_id=ACC-LOAD-2 partition=1 offset=1403 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:14,661 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1403
+2026-12-11 21:00:14,754 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-8347a21736ce433e9afd78d8d4ac3671 account_id=ACC-LOAD-4 partition=0 offset=347 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:14,761 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=347
+2026-12-11 21:00:14,794 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-d25fa4309f4d4818afb61f4fd8c97343 account_id=ACC-LOAD-5 partition=1 offset=1404 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:14,800 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1404
+2026-12-11 21:00:14,842 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-f1cd4b2a07cb4f918185755adcbe8a4a account_id=ACC-LOAD-6 partition=1 offset=1405 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:14,848 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1405
+2026-12-11 21:00:14,904 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-6f02ec75f4714b87bc4d4c3eaca30253 account_id=ACC-LOAD-1 partition=1 offset=1406 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:14,911 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1406
+2026-12-11 21:00:14,953 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-ef6fba915a8145f3a9bdbabb60555e57 account_id=ACC-LOAD-2 partition=1 offset=1407 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:14,981 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1407
+2026-12-11 21:00:15,054 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-32d1c1170a6546c2afd1bce78874d5fc account_id=ACC-LOAD-4 partition=0 offset=348 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:15,060 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=348
+2026-12-11 21:00:15,115 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-e86e799a25fd4666b19a254c9b231bfc account_id=ACC-LOAD-5 partition=1 offset=1408 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:15,120 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1408
+2026-12-11 21:00:15,182 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-014843f1a078485d91854f7cca006c68 account_id=ACC-LOAD-6 partition=1 offset=1409 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:15,187 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1409
+2026-12-11 21:00:15,225 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-8c862f19e2a24703b1cdbd371fb24b26 account_id=ACC-LOAD-1 partition=1 offset=1410 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:15,232 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1410
+2026-12-11 21:00:15,303 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-2b2d642cf51c430e8872784163de3f10 account_id=ACC-LOAD-2 partition=1 offset=1411 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:15,310 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1411
+2026-12-11 21:00:15,401 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-575b5ddaa96342a5a6ea897ea3145085 account_id=ACC-LOAD-4 partition=0 offset=349 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:15,407 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=349
+2026-12-11 21:00:15,446 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-23ed96ad7f134132b3d7ae1239142709 account_id=ACC-LOAD-5 partition=1 offset=1412 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:15,460 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1412
+2026-12-11 21:00:15,508 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-8624a84d361444b6ba4146e8d4f4e809 account_id=ACC-LOAD-6 partition=1 offset=1413 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:15,516 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1413
+2026-12-11 21:00:15,557 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-b6d1cdb3fc1c4d2897a64115d7a708d7 account_id=ACC-LOAD-1 partition=1 offset=1414 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:15,571 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1414
+2026-12-11 21:00:15,610 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-b4584bc5131f49cda17eed3bd39334fc account_id=ACC-LOAD-2 partition=1 offset=1415 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:15,618 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1415
+2026-12-11 21:00:15,710 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-d6b647ed656d4fc18bf95edba0cc5d5e account_id=ACC-LOAD-4 partition=0 offset=350 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:15,716 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=350
+2026-12-11 21:00:15,758 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-167e50ac64f7479eb0584ba7cab45c94 account_id=ACC-LOAD-5 partition=1 offset=1416 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:15,765 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1416
+2026-12-11 21:00:15,801 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-6ff01b7ab6e14cbfa449012913a75576 account_id=ACC-LOAD-6 partition=1 offset=1417 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:15,806 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1417
+2026-12-11 21:00:15,865 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-08c6f6a6ee6c456fb064bedbf0d565d0 account_id=ACC-LOAD-1 partition=1 offset=1418 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:15,907 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1418
+2026-12-11 21:00:16,045 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-47fbe1a0b3fa4e4cb1950ab0f31882a8 account_id=ACC-LOAD-2 partition=1 offset=1419 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:16,076 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1419
+2026-12-11 21:00:16,237 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-91a7cd0c4c8a446bad430a42c2424217 account_id=ACC-LOAD-4 partition=0 offset=351 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:16,246 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=351
+2026-12-11 21:00:16,287 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-9be427a7cf564771b6c0b037b3ba6c0e account_id=ACC-LOAD-5 partition=1 offset=1420 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:16,294 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1420
+2026-12-11 21:00:16,325 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-30821bb83a524046bf18eeb2df238608 account_id=ACC-LOAD-6 partition=1 offset=1421 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:16,331 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1421
+2026-12-11 21:00:16,370 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-246a0c08cdb343e7aab44a1435f211b0 account_id=ACC-LOAD-1 partition=1 offset=1422 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:16,377 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1422
+2026-12-11 21:00:16,423 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-5e0a4117a5604c3f94340ffe357bfe71 account_id=ACC-LOAD-2 partition=1 offset=1423 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:16,429 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1423
+2026-12-11 21:00:16,512 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-40bce2d9a96d4fea8840f5be48cc3a3d account_id=ACC-LOAD-4 partition=0 offset=352 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:16,518 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=352
+2026-12-11 21:00:16,581 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-88d16c62a7374a3996d492a9061bffa0 account_id=ACC-LOAD-5 partition=1 offset=1424 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:16,587 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1424
+2026-12-11 21:00:16,625 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-e98595fe51eb48698e487d2fa9b91c92 account_id=ACC-LOAD-6 partition=1 offset=1425 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:16,663 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1425
+2026-12-11 21:00:16,697 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-d3224620b37e4e1384314b6f2fc125bf account_id=ACC-LOAD-1 partition=1 offset=1426 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:16,703 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1426
+2026-12-11 21:00:16,745 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-16411b3ebbe24f02acee9492294aba28 account_id=ACC-LOAD-2 partition=1 offset=1427 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:16,776 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1427
+2026-12-11 21:00:16,880 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-f8722249e8c7426eb80aaa3a529c466a account_id=ACC-LOAD-4 partition=0 offset=353 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:16,885 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=353
+2026-12-11 21:00:16,936 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-a5c9a3f33cdc45048b15cc2b2980e662 account_id=ACC-LOAD-5 partition=1 offset=1428 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:16,965 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1428
+2026-12-11 21:00:17,001 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-3ced3b1377234e029e30a0eb6f504605 account_id=ACC-LOAD-6 partition=1 offset=1429 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:17,007 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1429
+2026-12-11 21:00:17,044 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-093bbd1e490742478f62cfaf90068c96 account_id=ACC-LOAD-1 partition=1 offset=1430 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:17,060 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1430
+2026-12-11 21:00:17,098 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-93ef0dd59181454988eeb6d1c12446e5 account_id=ACC-LOAD-2 partition=1 offset=1431 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:17,105 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1431
+2026-12-11 21:00:17,201 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-8530dfd6a04b4d8d87a5828f30d01815 account_id=ACC-LOAD-4 partition=0 offset=354 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:17,206 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=354
+2026-12-11 21:00:17,248 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-451265650abf4394b9f553592d0f0b61 account_id=ACC-LOAD-5 partition=1 offset=1432 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:17,259 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1432
+2026-12-11 21:00:17,315 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-9ab4657b9ff24e299bb7a98089d8eb91 account_id=ACC-LOAD-6 partition=1 offset=1433 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:17,321 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1433
+2026-12-11 21:00:17,354 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-37900945975e439792f0e01e5b0219ad account_id=ACC-LOAD-1 partition=1 offset=1434 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:17,361 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1434
+2026-12-11 21:00:17,406 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-cf23b597dc1d490e9c213fb784378bc3 account_id=ACC-LOAD-2 partition=1 offset=1435 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:17,412 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1435
+2026-12-11 21:00:17,492 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-a69b2f30b3644ab29f2897f01ce40631 account_id=ACC-LOAD-4 partition=0 offset=355 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:17,500 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=355
+2026-12-11 21:00:17,541 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-46305526afd649d0995be92a71e08512 account_id=ACC-LOAD-5 partition=1 offset=1436 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:17,548 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1436
+2026-12-11 21:00:17,595 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-a67fd773e1084d21b08185d5f1180c79 account_id=ACC-LOAD-6 partition=1 offset=1437 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:17,603 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1437
+2026-12-11 21:00:17,651 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-b8de477adfa645d7b3a4a249cc98a2af account_id=ACC-LOAD-1 partition=1 offset=1438 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:17,660 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1438
+2026-12-11 21:00:17,698 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-3d32432986c34898b314cbebbc3e0300 account_id=ACC-LOAD-2 partition=1 offset=1439 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:17,704 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1439
+2026-12-11 21:00:17,815 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-3f773432f55b4f08a83e5c2add2a17c1 account_id=ACC-LOAD-4 partition=0 offset=356 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:17,820 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=356
+2026-12-11 21:00:17,853 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-e8a1d05985594b36a9e470cc44e17c9c account_id=ACC-LOAD-5 partition=1 offset=1440 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:17,864 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1440
+2026-12-11 21:00:17,925 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-4fdf59ee35284f628cec201384debd8f account_id=ACC-LOAD-6 partition=1 offset=1441 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:17,936 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1441
+2026-12-11 21:00:18,011 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-78586c236581417199160119f3f95c29 account_id=ACC-LOAD-1 partition=1 offset=1442 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:18,016 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1442
+2026-12-11 21:00:18,053 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-0e58ebf3d1a2479e8d382fa2ef54d661 account_id=ACC-LOAD-2 partition=1 offset=1443 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:18,060 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1443
+2026-12-11 21:00:18,140 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-136e99491365474e9faec9a35e151334 account_id=ACC-LOAD-4 partition=0 offset=357 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:18,145 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=357
+2026-12-11 21:00:18,187 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-7902176ad3874d438c534a9cc669b138 account_id=ACC-LOAD-5 partition=1 offset=1444 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:18,193 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1444
+2026-12-11 21:00:18,275 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-8677a9668b4b4da099a7205bed3186a0 account_id=ACC-LOAD-6 partition=1 offset=1445 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:18,285 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1445
+2026-12-11 21:00:18,365 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-ded4131e83224177beaace9264fedf44 account_id=ACC-LOAD-1 partition=1 offset=1446 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:18,404 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1446
+2026-12-11 21:00:18,450 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-34df44f1458c4038b1215b1b83fedfc9 account_id=ACC-LOAD-2 partition=1 offset=1447 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:18,455 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1447
+2026-12-11 21:00:18,539 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-f2bebd382c8649f5b4a97ceb41c4fcd2 account_id=ACC-LOAD-4 partition=0 offset=358 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:18,547 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=358
+2026-12-11 21:00:18,600 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-2204022905f44523a7aec30cb42adc82 account_id=ACC-LOAD-5 partition=1 offset=1448 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:18,606 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1448
+2026-12-11 21:00:18,662 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-b502e2a86f8743dabdea6363c66bcd11 account_id=ACC-LOAD-6 partition=1 offset=1449 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:18,674 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1449
+2026-12-11 21:00:18,716 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-c6fd09d602c64280afe1920af17fa3e2 account_id=ACC-LOAD-1 partition=1 offset=1450 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:18,723 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1450
+2026-12-11 21:00:18,757 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-57f7448eb8c0401494fd7483bcdd38c5 account_id=ACC-LOAD-2 partition=1 offset=1451 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:18,766 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1451
+2026-12-11 21:00:18,835 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-065b3652122d4e5d935cfa037e9a4c74 account_id=ACC-LOAD-4 partition=0 offset=359 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:18,842 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=359
+2026-12-11 21:00:18,893 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-eb48b6f25dde40f6aca88c0b1ab43313 account_id=ACC-LOAD-5 partition=1 offset=1452 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:18,900 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1452
+2026-12-11 21:00:18,953 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-5250f43d6f0840e4a5b698da528c2f55 account_id=ACC-LOAD-6 partition=1 offset=1453 attempt=1 outcome=analytics_saved
+2026-12-11 21:00:18,961 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1453
+2026-12-11 21:01:14,953 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-d4c857046d3240be883e08834edc078c account_id=ACC-LOAD-1 partition=1 offset=1454 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:14,957 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1454
+2026-12-11 21:01:15,059 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-b08ce060809a482e8914ed3576c220e6 account_id=ACC-LOAD-2 partition=1 offset=1455 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:15,063 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1455
+2026-12-11 21:01:15,272 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-f07258446f944d6fa3bee50c89a0bdbb account_id=ACC-LOAD-4 partition=0 offset=360 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:15,277 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=360
+2026-12-11 21:01:15,385 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-6a2e504dfd32437988b180b07bc7e36f account_id=ACC-LOAD-5 partition=1 offset=1456 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:15,389 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1456
+2026-12-11 21:01:15,491 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-a85868e126ac4f2db3182e72023c1209 account_id=ACC-LOAD-6 partition=1 offset=1457 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:15,496 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1457
+2026-12-11 21:01:15,605 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-fc4e851ce7234d6182f375f1749cdd92 account_id=ACC-LOAD-1 partition=1 offset=1458 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:15,613 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1458
+2026-12-11 21:01:15,718 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-5cb3bacbb74e4fd19f6b78927fcc644b account_id=ACC-LOAD-2 partition=1 offset=1459 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:15,741 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1459
+2026-12-11 21:01:15,928 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-43b5964fdf7d477c9e03906686059785 account_id=ACC-LOAD-4 partition=0 offset=361 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:15,934 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=361
+2026-12-11 21:01:16,028 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-944620f3b9404e3fae4162a43d8e092f account_id=ACC-LOAD-5 partition=1 offset=1460 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:16,033 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1460
+2026-12-11 21:01:16,138 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-ce58048aab16415aaf3ffc80ef363e3b account_id=ACC-LOAD-6 partition=1 offset=1461 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:16,159 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1461
+2026-12-11 21:01:16,250 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-8caf7a2d10054d948066b797933fb792 account_id=ACC-LOAD-1 partition=1 offset=1462 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:16,256 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1462
+2026-12-11 21:01:16,345 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-488a0b94e7584312b53cb215dfec278c account_id=ACC-LOAD-2 partition=1 offset=1463 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:16,350 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1463
+2026-12-11 21:01:16,565 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-a33c365dc86d4000b357bcb589c1e4fe account_id=ACC-LOAD-4 partition=0 offset=362 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:16,571 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=362
+2026-12-11 21:01:16,686 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-61df17c675e84351b5a0c02493b86df1 account_id=ACC-LOAD-5 partition=1 offset=1464 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:16,691 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1464
+2026-12-11 21:01:16,787 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-280f44ab19334cdc94e2dcf626f6b432 account_id=ACC-LOAD-6 partition=1 offset=1465 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:16,793 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1465
+2026-12-11 21:01:16,893 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-716b3157953942daaf16ef56978b7de6 account_id=ACC-LOAD-1 partition=1 offset=1466 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:16,900 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1466
+2026-12-11 21:01:17,048 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-04134646ce3e493ba5eaf71dc7a02dcc account_id=ACC-LOAD-2 partition=1 offset=1467 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:17,072 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1467
+2026-12-11 21:01:17,268 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-16e7cbd561b8484f8516f246ad63a396 account_id=ACC-LOAD-4 partition=0 offset=363 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:17,276 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=363
+2026-12-11 21:01:17,402 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-3d62db2d1c8e4744a8ec42b4ccc76b8e account_id=ACC-LOAD-5 partition=1 offset=1468 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:17,411 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1468
+2026-12-11 21:01:17,525 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-d6d132ee82514ee98c8c56f15eb15844 account_id=ACC-LOAD-6 partition=1 offset=1469 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:17,531 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1469
+2026-12-11 21:01:17,647 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-ef73de053ca14bcbb78ecef0b7114a60 account_id=ACC-LOAD-1 partition=1 offset=1470 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:17,655 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1470
+2026-12-11 21:01:17,746 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-ccf180f47c714543be2918de50f19398 account_id=ACC-LOAD-2 partition=1 offset=1471 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:17,756 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1471
+2026-12-11 21:01:17,994 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-4c95ac805d094b4e80b5cb07a3f99301 account_id=ACC-LOAD-4 partition=0 offset=364 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:18,004 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=364
+2026-12-11 21:01:18,097 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-d9b10abdfb7e471485eb10cba769c0bc account_id=ACC-LOAD-5 partition=1 offset=1472 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:18,103 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1472
+2026-12-11 21:01:18,215 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-cc94132e90064d6996703e1e0c029294 account_id=ACC-LOAD-6 partition=1 offset=1473 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:18,222 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1473
+2026-12-11 21:01:18,351 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-1764fe76c2dc4a798a20055cf8b0777f account_id=ACC-LOAD-1 partition=1 offset=1474 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:18,377 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1474
+2026-12-11 21:01:18,541 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-3e403e9933ce45d483cf5213dcf5141a account_id=ACC-LOAD-2 partition=1 offset=1475 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:18,542 WARNING kafka.coordinator.heartbeat Heartbeat failed for group analytics-group because it is rebalancing
+2026-12-11 21:01:18,556 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1475
+2026-12-11 21:01:18,557 INFO kafka.coordinator.consumer Revoking previously assigned partitions {TopicPartition(topic='financial-events', partition=0), TopicPartition(topic='financial-events', partition=1)} for group analytics-group
+2026-12-11 21:01:18,557 INFO kafka.coordinator (Re-)joining group analytics-group
+2026-12-11 21:01:18,591 INFO kafka.coordinator Successfully joined group analytics-group <Generation 46 (member_id: kafka-python-2.2.15-9c19c81b-4ce4-40cd-a3df-8e8791cdbdd0, protocol: range)>
+2026-12-11 21:01:18,591 INFO kafka.coordinator Elected group leader -- performing partition assignments using range
+2026-12-11 21:01:18,687 INFO kafka.consumer.subscription_state Updated partition assignment: [TopicPartition(topic='financial-events', partition=0), TopicPartition(topic='financial-events', partition=1), TopicPartition(topic='financial-events', partition=2)]
+2026-12-11 21:01:18,688 INFO kafka.coordinator.consumer Setting newly assigned partitions {TopicPartition(topic='financial-events', partition=0), TopicPartition(topic='financial-events', partition=1), TopicPartition(topic='financial-events', partition=2)} for group analytics-group
+2026-12-11 21:01:18,703 INFO financial-consumer PARTITION_ASSIGNMENT group=analytics-group member_role=analytics partitions=['financial-events-0', 'financial-events-1', 'financial-events-2']
+2026-12-11 21:01:18,735 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-5e63b3e5c74346798714b2589d161ff0 account_id=ACC-LOAD-3 partition=2 offset=412 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:18,766 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=412
+2026-12-11 21:01:18,795 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-f19b0e1dffb446589b162fded5a100af account_id=ACC-LOAD-3 partition=2 offset=413 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:18,800 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=413
+2026-12-11 21:01:18,827 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-3db81400a8a548099b74fe506a1e8ea5 account_id=ACC-LOAD-4 partition=0 offset=365 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:18,872 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=365
+2026-12-11 21:01:18,901 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-23a3d1501d6b45988c7235417c1f0174 account_id=ACC-LOAD-5 partition=1 offset=1476 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:18,908 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1476
+2026-12-11 21:01:18,997 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-a99d994375494fbfba2c96556fa08fd2 account_id=ACC-LOAD-6 partition=1 offset=1477 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:19,002 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1477
+2026-12-11 21:01:19,115 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-44603791a8ae4b93a9c2862eb2023e6e account_id=ACC-LOAD-1 partition=1 offset=1478 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:19,120 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1478
+2026-12-11 21:01:19,224 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-eab823af171c4bb1bdf3a5bd8bb81f63 account_id=ACC-LOAD-2 partition=1 offset=1479 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:19,229 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1479
+2026-12-11 21:01:19,322 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-60e1ca9c89cf446dbbc7886658bef7b7 account_id=ACC-LOAD-3 partition=2 offset=414 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:19,325 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=414
+2026-12-11 21:01:19,443 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-141e4bc8b5e446c7a6ff14fe0b68b017 account_id=ACC-LOAD-4 partition=0 offset=366 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:19,447 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=366
+2026-12-11 21:01:19,554 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-4bd9be3daf4641bc84ee15013c8de54b account_id=ACC-LOAD-5 partition=1 offset=1480 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:19,560 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1480
+2026-12-11 21:01:19,658 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-c159270ce001459d9ee5d7c65733e50c account_id=ACC-LOAD-6 partition=1 offset=1481 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:19,664 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1481
+2026-12-11 21:01:19,761 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-546fc3ae17da4e53a92455f3eff213a8 account_id=ACC-LOAD-1 partition=1 offset=1482 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:19,765 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1482
+2026-12-11 21:01:19,873 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-5638492d47cd414e91b2aff20143afa4 account_id=ACC-LOAD-2 partition=1 offset=1483 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:19,878 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1483
+2026-12-11 21:01:19,976 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-65ed51afefc848c280db8e2bb7301e59 account_id=ACC-LOAD-3 partition=2 offset=415 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:19,981 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=415
+2026-12-11 21:01:20,101 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-b1f8c131f09849089447927105746ec4 account_id=ACC-LOAD-4 partition=0 offset=367 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:20,110 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=367
+2026-12-11 21:01:20,221 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-cfd5164b162647d28ad9936ae4660762 account_id=ACC-LOAD-5 partition=1 offset=1484 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:20,233 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1484
+2026-12-11 21:01:20,318 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-f810b3f550f144ee8ee00f3b53d16c3e account_id=ACC-LOAD-6 partition=1 offset=1485 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:20,323 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1485
+2026-12-11 21:01:20,411 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-2b15ee046e68497391ead41197ece2a0 account_id=ACC-LOAD-1 partition=1 offset=1486 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:20,421 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1486
+2026-12-11 21:01:20,538 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-cba065e3d1a041dbb82e9434c7ab7e6c account_id=ACC-LOAD-2 partition=1 offset=1487 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:20,547 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1487
+2026-12-11 21:01:20,659 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-610f2d2f03294b62924c9a9c2036cb3a account_id=ACC-LOAD-3 partition=2 offset=416 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:20,676 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=416
+2026-12-11 21:01:20,759 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-5d06d67c6cc84af495056d41007f7d5f account_id=ACC-LOAD-4 partition=0 offset=368 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:20,769 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=368
+2026-12-11 21:01:20,852 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-ccc921f98006474aa2fbc7cbeb57ebf2 account_id=ACC-LOAD-5 partition=1 offset=1488 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:20,857 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1488
+2026-12-11 21:01:20,961 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-1e89fa7aea4242e181cf244d8fce3815 account_id=ACC-LOAD-6 partition=1 offset=1489 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:20,970 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1489
+2026-12-11 21:01:21,066 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-3d2c5b06b9744eec85b8bc2e07065cbd account_id=ACC-LOAD-1 partition=1 offset=1490 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:21,074 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1490
+2026-12-11 21:01:21,177 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-cc9cd7a047ea48fdad722cb8f25d7068 account_id=ACC-LOAD-2 partition=1 offset=1491 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:21,182 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1491
+2026-12-11 21:01:21,282 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-584e7b4086684ce99942d40821feede3 account_id=ACC-LOAD-3 partition=2 offset=417 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:21,289 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=417
+2026-12-11 21:01:21,403 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-95c2845ef1eb4c5db0cadcc93a493e01 account_id=ACC-LOAD-4 partition=0 offset=369 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:21,411 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=0 offset=369
+2026-12-11 21:01:21,521 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-7c9db056661c4c36b807d038c61fce5a account_id=ACC-LOAD-5 partition=1 offset=1492 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:21,528 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1492
+2026-12-11 21:01:21,635 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-0b568a2fd8e34870a1dd6dd9eeb51f8c account_id=ACC-LOAD-6 partition=1 offset=1493 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:21,669 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1493
+2026-12-11 21:01:21,744 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-640c34f7e836481da2a2ea91a7b0e5e8 account_id=ACC-LOAD-1 partition=1 offset=1494 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:21,745 WARNING kafka.coordinator.heartbeat Heartbeat failed for group analytics-group because it is rebalancing
+2026-12-11 21:01:21,750 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=1 offset=1494
+2026-12-11 21:01:21,751 INFO kafka.coordinator.consumer Revoking previously assigned partitions {TopicPartition(topic='financial-events', partition=0), TopicPartition(topic='financial-events', partition=1), TopicPartition(topic='financial-events', partition=2)} for group analytics-group
+2026-12-11 21:01:21,751 INFO kafka.coordinator (Re-)joining group analytics-group
+2026-12-11 21:01:21,755 INFO kafka.coordinator Successfully joined group analytics-group <Generation 47 (member_id: kafka-python-2.2.15-9c19c81b-4ce4-40cd-a3df-8e8791cdbdd0, protocol: range)>
+2026-12-11 21:01:21,755 INFO kafka.coordinator Elected group leader -- performing partition assignments using range
+2026-12-11 21:01:21,789 INFO kafka.consumer.subscription_state Updated partition assignment: [TopicPartition(topic='financial-events', partition=2)]
+2026-12-11 21:01:21,789 INFO kafka.coordinator.consumer Setting newly assigned partitions {TopicPartition(topic='financial-events', partition=2)} for group analytics-group
+2026-12-11 21:01:21,915 INFO financial-consumer PARTITION_ASSIGNMENT group=analytics-group member_role=analytics partitions=['financial-events-2']
+2026-12-11 21:01:21,940 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-d0eb6b5792cc4bf8909c20f09a313c22 account_id=ACC-LOAD-3 partition=2 offset=418 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:21,945 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=418
+2026-12-11 21:01:22,563 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-5651f2cccc91499990efa83beff8a9f1 account_id=ACC-LOAD-3 partition=2 offset=419 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:22,568 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=419
+2026-12-11 21:01:23,395 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-95a2c481a89a490b89712a7ea03d5018 account_id=ACC-LOAD-3 partition=2 offset=420 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:23,418 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=420
+2026-12-11 21:01:24,014 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-5e822aef34054a0ca85595cc3f244a5a account_id=ACC-LOAD-3 partition=2 offset=421 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:24,020 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=421
+2026-12-11 21:01:24,668 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-a5bc050a0f434d85af1e55bf0fa183d1 account_id=ACC-LOAD-3 partition=2 offset=422 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:24,678 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=422
+2026-12-11 21:01:25,364 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-34c77e7077904233838db492530bf337 account_id=ACC-LOAD-3 partition=2 offset=423 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:25,373 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=423
+2026-12-11 21:01:25,996 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-eb76f56d959e43ba8018911301901645 account_id=ACC-LOAD-3 partition=2 offset=424 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:26,002 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=424
+2026-12-11 21:01:26,660 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-2029342a7eb2425291838e61781e4e84 account_id=ACC-LOAD-3 partition=2 offset=425 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:26,673 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=425
+2026-12-11 21:01:27,328 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-2aeeec411edb4be199238b8078477090 account_id=ACC-LOAD-3 partition=2 offset=426 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:27,333 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=426
+2026-12-11 21:01:27,970 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-bfcd8e2bd85447b3812aa2bf028db243 account_id=ACC-LOAD-3 partition=2 offset=427 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:27,976 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=427
+2026-12-11 21:01:28,735 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-6c88ba948b894666ab18cb0246bedc8a account_id=ACC-LOAD-3 partition=2 offset=428 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:28,740 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=428
+2026-12-11 21:01:29,377 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-3981ae890ea8482fb0760e84f2ab1482 account_id=ACC-LOAD-3 partition=2 offset=429 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:29,382 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=429
+2026-12-11 21:01:30,000 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-526d2d246c3b454090338e371aee441d account_id=ACC-LOAD-3 partition=2 offset=430 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:30,005 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=430
+2026-12-11 21:01:30,677 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-64ac7a1df7ae4d53b2123364cbde6ed2 account_id=ACC-LOAD-3 partition=2 offset=431 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:30,687 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=431
+2026-12-11 21:01:31,294 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-f6d029d56d9449c4b60991ad67914fc1 account_id=ACC-LOAD-3 partition=2 offset=432 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:31,299 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=432
+2026-12-11 21:01:31,914 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-5081590087644f7a9900238127d337cb account_id=ACC-LOAD-3 partition=2 offset=433 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:31,918 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=433
+2026-12-11 21:01:32,517 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-2a0a6f3015724e97ac2b79091bded2cb account_id=ACC-LOAD-3 partition=2 offset=434 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:32,523 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=434
+2026-12-11 21:01:33,267 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-113690c7e22e40e09f88d62e45d5fc10 account_id=ACC-LOAD-3 partition=2 offset=435 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:33,306 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=435
+2026-12-11 21:01:33,957 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-f6b9deaabef543488d2526366d4f909d account_id=ACC-LOAD-3 partition=2 offset=436 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:33,962 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=436
+2026-12-11 21:01:34,582 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-d3f10c8c28af4a2b932618b21fda6b72 account_id=ACC-LOAD-3 partition=2 offset=437 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:34,588 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=437
+2026-12-11 21:01:35,234 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-ecc81d94038f4f3d941730aa88f38639 account_id=ACC-LOAD-3 partition=2 offset=438 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:35,239 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=438
+2026-12-11 21:01:35,852 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-38f9a8b798d948d0bce6d45ecf143dff account_id=ACC-LOAD-3 partition=2 offset=439 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:35,856 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=439
+2026-12-11 21:01:36,487 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-6bec9ddccfa3444fa3f7e20b53965aa8 account_id=ACC-LOAD-3 partition=2 offset=440 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:36,491 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=440
+2026-12-11 21:01:37,121 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-0ef46eb0a9cd424bae29aaa3887573c4 account_id=ACC-LOAD-3 partition=2 offset=441 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:37,148 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=441
+2026-12-11 21:01:37,741 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-d3d012f336c64f928f435ff43b9a5ba9 account_id=ACC-LOAD-3 partition=2 offset=442 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:37,746 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=442
+2026-12-11 21:01:38,420 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-d9350f826ac34b3cbb006c3f074dbdb2 account_id=ACC-LOAD-3 partition=2 offset=443 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:38,425 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=443
+2026-12-11 21:01:39,053 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-f4ae3ae97634461684ddb6f399aeacce account_id=ACC-LOAD-3 partition=2 offset=444 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:39,058 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=444
+2026-12-11 21:01:39,687 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-a940eaf1a719496b939df1a0c133d821 account_id=ACC-LOAD-3 partition=2 offset=445 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:39,692 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=445
+2026-12-11 21:01:40,321 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-c87934f77ef042ef988b4f6dcf627998 account_id=ACC-LOAD-3 partition=2 offset=446 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:40,328 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=446
+2026-12-11 21:01:40,997 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-a95ef215cacb4e9f96faa5788a01d0c3 account_id=ACC-LOAD-3 partition=2 offset=447 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:41,002 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=447
+2026-12-11 21:01:41,627 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-8d02ee357b5b4669b974192626100362 account_id=ACC-LOAD-3 partition=2 offset=448 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:41,635 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=448
+2026-12-11 21:01:42,269 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-c3d7c3000aea4310bbbc5b162db6844b account_id=ACC-LOAD-3 partition=2 offset=449 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:42,273 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=449
+2026-12-11 21:01:42,904 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-3849dd03a7c44e6e8961b62aae396e17 account_id=ACC-LOAD-3 partition=2 offset=450 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:42,910 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=450
+2026-12-11 21:01:43,678 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-8560c73785174334aad2024bca88e559 account_id=ACC-LOAD-3 partition=2 offset=451 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:43,704 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=451
+2026-12-11 21:01:44,319 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-c4b4c119391b4920ba2428d63a275d81 account_id=ACC-LOAD-3 partition=2 offset=452 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:44,322 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=452
+2026-12-11 21:01:44,929 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-62c9988ad35b4d5d8558833a0f0dc77d account_id=ACC-LOAD-3 partition=2 offset=453 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:44,933 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=453
+2026-12-11 21:01:45,521 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-9336107dd66845f3bcfa85fbed2994d7 account_id=ACC-LOAD-3 partition=2 offset=454 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:45,525 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=454
+2026-12-11 21:01:46,161 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-e1df95fca0054b43985c4353aac911cc account_id=ACC-LOAD-3 partition=2 offset=455 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:46,176 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=455
+2026-12-11 21:01:46,792 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-b0e4721ee0b6474baeaf4a48803207da account_id=ACC-LOAD-3 partition=2 offset=456 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:46,796 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=456
+2026-12-11 21:01:47,433 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-b2df9168297446838a129c01e5db259c account_id=ACC-LOAD-3 partition=2 offset=457 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:47,437 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=457
+2026-12-11 21:01:48,543 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-5191f7e6f4e64e3daf759dde56f48cdb account_id=ACC-LOAD-3 partition=2 offset=458 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:48,552 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=458
+2026-12-11 21:01:49,017 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-2841dc427b714f3abc358a2822c1bb03 account_id=ACC-LOAD-3 partition=2 offset=459 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:49,022 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=459
+2026-12-11 21:01:49,474 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-1f772a07bc1b468fab57513217c11131 account_id=ACC-LOAD-3 partition=2 offset=460 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:49,484 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=460
+2026-12-11 21:01:49,942 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-8ed25294b27e450eb728590334f59fc1 account_id=ACC-LOAD-3 partition=2 offset=461 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:49,948 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=461
+2026-12-11 21:01:50,372 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-045fb683d67548a2b4821eaa3a7d1040 account_id=ACC-LOAD-3 partition=2 offset=462 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:50,378 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=462
+2026-12-11 21:01:50,832 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-4fd16e53a7544efbacef61ed87794409 account_id=ACC-LOAD-3 partition=2 offset=463 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:50,837 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=463
+2026-12-11 21:01:51,264 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-419b189ac222422ab6a6f9bee5e523ed account_id=ACC-LOAD-3 partition=2 offset=464 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:51,268 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=464
+2026-12-11 21:01:51,735 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-89400f762b1b4349beed2cf1718501d8 account_id=ACC-LOAD-3 partition=2 offset=465 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:51,740 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=465
+2026-12-11 21:01:52,171 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-59c879696b984a709f718cfd523b4021 account_id=ACC-LOAD-3 partition=2 offset=466 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:52,176 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=466
+2026-12-11 21:01:52,660 INFO financial-consumer PROCESSED role=analytics group=analytics-group event_id=load-4713e78a409544e6a56f3ec1d1f63c75 account_id=ACC-LOAD-3 partition=2 offset=467 attempt=1 outcome=analytics_saved
+2026-12-11 21:01:52,666 INFO financial-consumer OFFSET_COMMITTED group=analytics-group partition=2 offset=467
+

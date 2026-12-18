@@ -1,0 +1,6 @@
+COMMAND:
+reset-offsets --to-earliest --execute
+
+OUTPUT:
+
+GROUP                          TOPIC                          PARTITION  NEW-OFFSET     analytics-group                financial-events               1          0              analytics-group                financial-events               2          0              analytics-group                financial-events               0          0              

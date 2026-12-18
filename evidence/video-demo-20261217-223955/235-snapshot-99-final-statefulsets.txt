@@ -1,0 +1,8 @@
+COMMAND:
+minikube kubectl -- -n banking-a4 get statefulsets -o wide
+
+OUTPUT:
+NAME       READY   AGE    CONTAINERS   IMAGES
+kafka      3/3     6d8h   kafka        bank-kafka:3.9.1
+postgres   1/1     6d8h   postgres     postgres:16.6-alpine
+

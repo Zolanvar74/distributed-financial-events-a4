@@ -1,0 +1,9 @@
+COMMAND:
+analytics-group after Pod replacement
+
+OUTPUT:
+
+GROUP           TOPIC            PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                              HOST            CLIENT-ID
+analytics-group financial-events 1          2546            2546            0               kafka-python-2.2.15-07f93c83-1e98-4dc4-8411-bb2fd058e62e /10.244.0.59    kafka-python-2.2.15
+analytics-group financial-events 0          634             635             1               kafka-python-2.2.15-07f93c83-1e98-4dc4-8411-bb2fd058e62e /10.244.0.59    kafka-python-2.2.15
+analytics-group financial-events 2          703             703             0               kafka-python-2.2.15-80f5c6a6-4810-4316-8a53-ff819dc0aac6 /10.244.0.62    kafka-python-2.2.15

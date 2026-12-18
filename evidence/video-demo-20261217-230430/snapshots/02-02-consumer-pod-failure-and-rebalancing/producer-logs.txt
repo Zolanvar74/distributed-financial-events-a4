@@ -1,0 +1,60 @@
+INFO:     127.0.0.1:35012 - "POST /events HTTP/1.1" 202 Accepted
+2026-12-17 19:38:27,358 INFO financial-producer PUBLISHED event_id=load-38185ac7c2af4c0b92544c298a4bd9aa account_id=ACC-LOAD-1 partition=1 offset=2644
+INFO:     127.0.0.1:35014 - "POST /events HTTP/1.1" 202 Accepted
+2026-12-17 19:38:27,446 INFO financial-producer PUBLISHED event_id=load-a9c71d4cb9af40d4a370c36dd4f7e359 account_id=ACC-LOAD-2 partition=1 offset=2645
+INFO:     127.0.0.1:35016 - "POST /events HTTP/1.1" 202 Accepted
+2026-12-17 19:38:27,544 INFO financial-producer PUBLISHED event_id=load-c705490430bd4a199aac1ddc500daaed account_id=ACC-LOAD-3 partition=2 offset=727
+INFO:     127.0.0.1:35018 - "POST /events HTTP/1.1" 202 Accepted
+2026-12-17 19:38:27,641 INFO financial-producer PUBLISHED event_id=load-64d514b199854a70866aeb67f895e6b4 account_id=ACC-LOAD-4 partition=0 offset=659
+INFO:     127.0.0.1:35028 - "POST /events HTTP/1.1" 202 Accepted
+2026-12-17 19:38:27,743 INFO financial-producer PUBLISHED event_id=load-a10a83cbc3cc41c3a0d7a99d608a69f6 account_id=ACC-LOAD-5 partition=1 offset=2646
+INFO:     127.0.0.1:35040 - "POST /events HTTP/1.1" 202 Accepted
+2026-12-17 19:38:27,829 INFO financial-producer PUBLISHED event_id=load-89b6562b263746fbb5747b3ecb9887d3 account_id=ACC-LOAD-6 partition=1 offset=2647
+INFO:     127.0.0.1:35054 - "POST /events HTTP/1.1" 202 Accepted
+2026-12-17 19:38:27,948 INFO financial-producer PUBLISHED event_id=load-b197645a83384bac81b062b3b41d8fcf account_id=ACC-LOAD-1 partition=1 offset=2648
+INFO:     127.0.0.1:35064 - "POST /events HTTP/1.1" 202 Accepted
+2026-12-17 19:38:28,045 INFO financial-producer PUBLISHED event_id=load-8c91a7aada6c4797b0b1c37ecd8e892b account_id=ACC-LOAD-2 partition=1 offset=2649
+INFO:     127.0.0.1:35074 - "POST /events HTTP/1.1" 202 Accepted
+2026-12-17 19:38:28,165 INFO financial-producer PUBLISHED event_id=load-f91d6ab68e144f6dbc8509b2c948b051 account_id=ACC-LOAD-3 partition=2 offset=728
+INFO:     127.0.0.1:35080 - "POST /events HTTP/1.1" 202 Accepted
+2026-12-17 19:38:28,387 INFO financial-producer PUBLISHED event_id=load-e6563e2a25ec4f0c83e491bb0477ca2b account_id=ACC-LOAD-4 partition=0 offset=660
+INFO:     127.0.0.1:35082 - "POST /events HTTP/1.1" 202 Accepted
+INFO:     10.244.0.1:35440 - "GET /ready HTTP/1.1" 200 OK
+2026-12-17 19:38:28,591 INFO financial-producer PUBLISHED event_id=load-2f93f7aa0261441bbd142e651ea6480f account_id=ACC-LOAD-5 partition=1 offset=2650
+INFO:     127.0.0.1:35098 - "POST /events HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:35112 - "POST /events HTTP/1.1" 202 Accepted
+2026-12-17 19:38:28,805 INFO financial-producer PUBLISHED event_id=load-08dee80c3904407aa6aaddfa18815ff2 account_id=ACC-LOAD-6 partition=1 offset=2651
+2026-12-17 19:38:28,897 INFO financial-producer PUBLISHED event_id=load-628081bd243443f1bd738eb858ea346b account_id=ACC-LOAD-1 partition=1 offset=2652
+INFO:     127.0.0.1:35122 - "POST /events HTTP/1.1" 202 Accepted
+2026-12-17 19:38:29,060 INFO financial-producer PUBLISHED event_id=load-926801e479044817aed545defe1a2f92 account_id=ACC-LOAD-2 partition=1 offset=2653
+INFO:     127.0.0.1:35132 - "POST /events HTTP/1.1" 202 Accepted
+2026-12-17 19:38:29,156 INFO financial-producer PUBLISHED event_id=load-003a2060a2d749b4b47856eed6db9ead account_id=ACC-LOAD-3 partition=2 offset=729
+INFO:     127.0.0.1:35134 - "POST /events HTTP/1.1" 202 Accepted
+2026-12-17 19:38:29,246 INFO financial-producer PUBLISHED event_id=load-3df2028743da479685a1ecc40a9e361b account_id=ACC-LOAD-4 partition=0 offset=661
+INFO:     127.0.0.1:35138 - "POST /events HTTP/1.1" 202 Accepted
+2026-12-17 19:38:29,328 INFO financial-producer PUBLISHED event_id=load-69ff1f6e72f546b3ae98f4d50a5bf65c account_id=ACC-LOAD-5 partition=1 offset=2654
+INFO:     127.0.0.1:35150 - "POST /events HTTP/1.1" 202 Accepted
+2026-12-17 19:38:29,418 INFO financial-producer PUBLISHED event_id=load-9a75dd6861d94ebd93b61cee651308f5 account_id=ACC-LOAD-6 partition=1 offset=2655
+INFO:     127.0.0.1:35152 - "POST /events HTTP/1.1" 202 Accepted
+INFO:     10.244.0.1:35446 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:55352 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:55354 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:55358 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:53814 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:53820 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:53830 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:51328 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:51340 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:51350 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:36514 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:36530 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:36534 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:38314 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:38320 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:38336 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:44412 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:44428 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:44430 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:34230 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:34234 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:34250 - "GET /health HTTP/1.1" 200 OK

@@ -1,0 +1,65 @@
+COMMAND:
+minikube kubectl -- -n banking-a4 logs deployment/producer --since=10m --tail=60
+
+OUTPUT:
+INFO:     10.244.0.1:57304 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:57318 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:43236 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:43244 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:43254 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:56810 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:56820 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:56822 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:52614 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:52622 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:52632 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:55842 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:55848 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:55858 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:43492 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:43496 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:43506 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:55660 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:55664 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:55670 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:37276 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:37292 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:37302 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:53678 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:53684 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:53686 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:37450 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:37456 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:37460 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:34768 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:34778 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:34790 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:41900 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:41902 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:41914 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:33224 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:33228 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:33238 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:53074 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:53084 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:53100 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:38364 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:38376 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:38392 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:40248 - "GET /ready HTTP/1.1" 200 OK
+2026-12-17 19:49:44,668 INFO kafka.client Closing idle connection 1, last active 540087 ms ago
+2026-12-17 19:49:44,669 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka-0.kafka-headless.banking-a4.svc.cluster.local:9092 <connected> [IPv4 ('10.244.0.57', 9092)]>: Closing connection. 
+INFO:     10.244.0.1:40258 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:40270 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:35590 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:35600 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:35614 - "GET /health HTTP/1.1" 200 OK
+2026-12-17 19:50:01,925 INFO kafka.client Closing idle connection 2, last active 540012 ms ago
+2026-12-17 19:50:01,925 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=2 host=kafka-1.kafka-headless.banking-a4.svc.cluster.local:9092 <connected> [IPv4 ('10.244.0.56', 9092)]>: Closing connection. 
+INFO:     10.244.0.1:50890 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:50906 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:50910 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:45736 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:45750 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:45752 - "GET /health HTTP/1.1" 200 OK
+

@@ -1,0 +1,8 @@
+COMMAND:
+main topic offsets after load
+
+OUTPUT:
+financial-events:0:450
+financial-events:1:1816
+financial-events:2:509
+

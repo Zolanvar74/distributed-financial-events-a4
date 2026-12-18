@@ -1,0 +1,6 @@
+COMMAND:
+minikube kubectl -- -n banking-a4 scale deployment/analytics-consumer --replicas=0
+
+OUTPUT:
+deployment.apps/analytics-consumer scaled
+

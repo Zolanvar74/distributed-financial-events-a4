@@ -1,0 +1,6 @@
+COMMAND:
+minikube kubectl -- -n banking-a4 exec postgres-0 -- sh -c "psql -U \"$POSTGRES_USER\" -d \"$POSTGRES_DB\" -At -c \"$1\"" sh "SELECT (SELECT COUNT(*) FROM analytics_events)::text || '|' || (SELECT COUNT(*) FROM fraud_events)::text;"
+
+OUTPUT:
+2218|2218
+

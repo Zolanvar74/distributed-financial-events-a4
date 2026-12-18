@@ -1,0 +1,10 @@
+COMMAND:
+minikube kubectl -- -n banking-a4 get pvc
+
+OUTPUT:
+NAME                       STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE
+kafka-data-kafka-0         Bound    pvc-392e2f6d-d622-40af-9d69-bc24f07ed030   2Gi        RWO            standard       <unset>                 9h
+kafka-data-kafka-1         Bound    pvc-54ae318d-4f07-4c82-a9a1-5eb77330fc53   2Gi        RWO            standard       <unset>                 9h
+kafka-data-kafka-2         Bound    pvc-4d1db438-c8aa-4bee-897d-8bd03aba53fa   2Gi        RWO            standard       <unset>                 9h
+postgres-data-postgres-0   Bound    pvc-08cf61e4-b668-4fbf-b500-3ba218a3daae   2Gi        RWO            standard       <unset>                 9h
+

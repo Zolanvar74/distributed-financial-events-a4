@@ -1,0 +1,8 @@
+COMMAND:
+Analytics Pods after failure recovery
+
+OUTPUT:
+NAME                                  READY   STATUS    RESTARTS   AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+analytics-consumer-66bc5fbd97-l5vq5   1/1     Running   0          17s   10.244.0.58   minikube   <none>           <none>
+analytics-consumer-66bc5fbd97-vpq7c   1/1     Running   0          11m   10.244.0.51   minikube   <none>           <none>
+

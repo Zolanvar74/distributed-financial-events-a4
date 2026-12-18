@@ -1,0 +1,8 @@
+COMMAND:
+minikube kubectl -- -n banking-a4 exec kafka-0 -- sh -c "if [ -x /opt/kafka/bin/kafka-get-offsets.sh ]; then /opt/kafka/bin/kafka-get-offsets.sh --bootstrap-server kafka-bootstrap:9092 --topic \"$1\" --time -1; else /opt/kafka/bin/kafka-run-class.sh kafka.tools.GetOffsetShell --broker-list kafka-bootstrap:9092 --topic \"$1\" --time -1; fi" sh financial-events-dlq
+
+OUTPUT:
+financial-events-dlq:0:0
+financial-events-dlq:1:0
+financial-events-dlq:2:9
+

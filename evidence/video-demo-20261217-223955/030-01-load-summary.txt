@@ -1,0 +1,42 @@
+COMMAND:
+scripts/load.py --count 180
+
+OUTPUT:
+960ee9d0460590eed775762d1275 partition=1 offset=1912
+ACK 146/180 event_id=load-efce5ee607d84a3a889ef56ac2ac62f1 partition=1 offset=1913
+ACK 147/180 event_id=load-96585b4fee454f4088e31b54c880ee4d partition=2 offset=533
+ACK 148/180 event_id=load-94cec4c9da81460aa71ec4a6ddfed4da partition=0 offset=474
+ACK 149/180 event_id=load-5504b93cea0c4f489dde043d5f9c6d2b partition=1 offset=1914
+ACK 150/180 event_id=load-c98ded23f1d04e138f16f841dadaece3 partition=1 offset=1915
+ACK 151/180 event_id=load-c71c143c129740f5888fa171bc7341fd partition=1 offset=1916
+ACK 152/180 event_id=load-380cceecded64ad2a6a4f662e84de22c partition=1 offset=1917
+ACK 153/180 event_id=load-543cb94027554a2a933d623178635354 partition=2 offset=534
+ACK 154/180 event_id=load-91e3a5591dec4b888f3764b28b587960 partition=0 offset=475
+ACK 155/180 event_id=load-23067f61c7d24a6fb8fc00630713cbd3 partition=1 offset=1918
+ACK 156/180 event_id=load-ff4e043467554281a0510b03abc557b2 partition=1 offset=1919
+ACK 157/180 event_id=load-267a52861fc9421798c9765c916c8d90 partition=1 offset=1920
+ACK 158/180 event_id=load-b1bc56fc73aa4371b1d47b28fe4f1768 partition=1 offset=1921
+ACK 159/180 event_id=load-27eec397de3345e4854d65a5dd5b5cda partition=2 offset=535
+ACK 160/180 event_id=load-8b34d5ef80c646db82b5af0f24f9622b partition=0 offset=476
+ACK 161/180 event_id=load-3cc868abb130401c986a6d4294f8fb35 partition=1 offset=1922
+ACK 162/180 event_id=load-84f5f962023941a0ad3d12046d9196c5 partition=1 offset=1923
+ACK 163/180 event_id=load-82366b1875dd410a98b410c77b154698 partition=1 offset=1924
+ACK 164/180 event_id=load-c4c7fb707917412cb4fae187709c30a9 partition=1 offset=1925
+ACK 165/180 event_id=load-32df3e6d68f34d89ac20386c25731ee6 partition=2 offset=536
+ACK 166/180 event_id=load-c4a2d19022a544f98877dcbd874211dd partition=0 offset=477
+ACK 167/180 event_id=load-8adc3129d64d486ca957ad18fd73ad1c partition=1 offset=1926
+ACK 168/180 event_id=load-b61cd6a1edf747b585f0d958e0482795 partition=1 offset=1927
+ACK 169/180 event_id=load-f457affe8a89417aab943328b17718b7 partition=1 offset=1928
+ACK 170/180 event_id=load-c624086f644e4ed0acb35d9183eb3512 partition=1 offset=1929
+ACK 171/180 event_id=load-02d1e1ba7ca14ba39d66fcec0ab5344d partition=2 offset=537
+ACK 172/180 event_id=load-cd670d4583934d09966409f0e50e9cbc partition=0 offset=478
+ACK 173/180 event_id=load-1be429e3c5154fb28b92fc0988bae30b partition=1 offset=1930
+ACK 174/180 event_id=load-7b392116c012433bbd39fc65a5eb7930 partition=1 offset=1931
+ACK 175/180 event_id=load-8e2f9ed66f8e42759c5e9da4013d6ed4 partition=1 offset=1932
+ACK 176/180 event_id=load-82ca65aefc7443998643cc8711d97180 partition=1 offset=1933
+ACK 177/180 event_id=load-48af2f3fc6a94a52a3665ae05ab3c4bb partition=2 offset=538
+ACK 178/180 event_id=load-562ba0d261e8476a9abf6165296c8d2e partition=0 offset=479
+ACK 179/180 event_id=load-bc5e219a58da461eb1f6a837a502aff8 partition=1 offset=1934
+ACK 180/180 event_id=load-ac872a227e5646469e3118d1db5d209a partition=1 offset=1935
+LOAD_FINISHED acknowledged=180 failed=0 requested=180
+

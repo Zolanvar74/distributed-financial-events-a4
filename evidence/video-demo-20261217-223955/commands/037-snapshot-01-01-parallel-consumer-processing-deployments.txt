@@ -1,0 +1,9 @@
+COMMAND:
+minikube kubectl -- -n banking-a4 get deployments -o wide
+
+OUTPUT:
+NAME                 READY   UP-TO-DATE   AVAILABLE   AGE    CONTAINERS           IMAGES               SELECTOR
+analytics-consumer   2/2     2            2           6d7h   analytics-consumer   bank-event-app:1.0   app=analytics-consumer
+fraud-consumer       2/2     2            2           6d7h   fraud-consumer       bank-event-app:1.0   app=fraud-consumer
+producer             1/1     1            1           6d7h   producer             bank-event-app:1.0   app=producer
+

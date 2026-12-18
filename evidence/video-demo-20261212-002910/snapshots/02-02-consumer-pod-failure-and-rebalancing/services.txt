@@ -1,0 +1,5 @@
+NAME              TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)             AGE   SELECTOR
+kafka-bootstrap   ClusterIP   10.100.205.29   <none>        9092/TCP            9h    app=kafka
+kafka-headless    ClusterIP   None            <none>        9092/TCP,9093/TCP   9h    app=kafka
+postgres          ClusterIP   10.108.50.161   <none>        5432/TCP            9h    app=postgres
+producer          ClusterIP   10.98.179.85    <none>        8000/TCP            9h    app=producer

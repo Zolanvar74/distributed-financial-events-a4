@@ -1,0 +1,5 @@
+
+GROUP           TOPIC            PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                              HOST            CLIENT-ID
+fraud-group     financial-events 1          1696            1696            0               kafka-python-2.2.15-1d37429f-a253-43d1-80cd-a9120feb253f /10.244.0.52    kafka-python-2.2.15
+fraud-group     financial-events 0          420             420             0               kafka-python-2.2.15-1d37429f-a253-43d1-80cd-a9120feb253f /10.244.0.52    kafka-python-2.2.15
+fraud-group     financial-events 2          468             468             0               kafka-python-2.2.15-ed0ba10d-1936-493a-9485-fdd95e895058 /10.244.0.55    kafka-python-2.2.15

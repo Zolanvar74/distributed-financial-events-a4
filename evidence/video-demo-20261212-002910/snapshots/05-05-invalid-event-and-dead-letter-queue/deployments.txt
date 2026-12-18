@@ -1,0 +1,4 @@
+NAME                 READY   UP-TO-DATE   AVAILABLE   AGE   CONTAINERS           IMAGES               SELECTOR
+analytics-consumer   2/2     2            2           9h    analytics-consumer   bank-event-app:1.0   app=analytics-consumer
+fraud-consumer       2/2     2            2           9h    fraud-consumer       bank-event-app:1.0   app=fraud-consumer
+producer             1/1     1            1           9h    producer             bank-event-app:1.0   app=producer

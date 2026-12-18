@@ -1,0 +1,65 @@
+COMMAND:
+minikube kubectl -- -n banking-a4 logs deployment/producer --since=10m --tail=60
+
+OUTPUT:
+INFO:     10.244.0.1:43018 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:43032 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:43048 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:51972 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:51984 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:51994 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:60744 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:60746 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:60762 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:42558 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:42560 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:42576 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:55796 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:55810 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:55826 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:34476 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:34478 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:34490 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:59008 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:59016 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:59018 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:57222 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:57238 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:57242 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:44758 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:44760 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:44764 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:40006 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:40008 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:40012 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:53454 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:53464 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:53466 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:39172 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:39182 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:39198 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:45236 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:45240 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:45248 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:53642 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:53654 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:53656 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:58832 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:58834 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:58844 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:42898 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:42906 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:42908 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:35322 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:35334 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:35340 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:51256 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:51262 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:51268 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:39750 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:39760 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:39766 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:60234 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:60246 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:60256 - "GET /ready HTTP/1.1" 200 OK
+

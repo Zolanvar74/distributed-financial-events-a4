@@ -1,0 +1,53 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: kafka-topic-init
+  namespace: banking-a4
+spec:
+  backoffLimit: 30
+  activeDeadlineSeconds: 900
+  template:
+    metadata:
+      labels:
+        app: kafka-topic-init
+    spec:
+      restartPolicy: OnFailure
+      containers:
+        - name: topic-init
+          image: bank-kafka:3.9.1
+          imagePullPolicy: IfNotPresent
+          command: ["/bin/bash", "-ec"]
+          args:
+            - |
+              KAFKA=/opt/kafka/bin/kafka-topics.sh
+              BOOTSTRAP=kafka-bootstrap:9092
+
+              echo "Waiting for Kafka brokers..."
+              for i in $(seq 1 120); do
+                if /opt/kafka/bin/kafka-broker-api-versions.sh --bootstrap-server "$BOOTSTRAP" >/dev/null 2>&1; then
+                  break
+                fi
+                sleep 5
+              done
+
+              create_topic() {
+                topic="$1"
+                until "$KAFKA" --bootstrap-server "$BOOTSTRAP" \
+                  --create --if-not-exists \
+                  --topic "$topic" \
+                  --partitions 3 \
+                  --replication-factor 3 \
+                  --config min.insync.replicas=2 \
+                  --config retention.ms=604800000
+                do
+                  echo "Topic $topic not ready for RF=3 yet; retrying..."
+                  sleep 5
+                done
+              }
+
+              create_topic financial-events
+              create_topic financial-events-dlq
+
+              echo "Topic initialization completed."
+              "$KAFKA" --bootstrap-server "$BOOTSTRAP" --describe --topic financial-events
+              "$KAFKA" --bootstrap-server "$BOOTSTRAP" --describe --topic financial-events-dlq

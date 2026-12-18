@@ -1,0 +1,7 @@
+COMMAND:
+minikube kubectl -- -n banking-a4 rollout status statefulset/kafka --timeout=600s
+
+OUTPUT:
+Waiting for 1 pods to be ready...
+partitioned roll out complete: 3 new pods have been updated...
+

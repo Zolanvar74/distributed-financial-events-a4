@@ -1,0 +1,15 @@
+COMMAND:
+minikube kubectl -- -n banking-a4 exec postgres-0 -- sh -c "psql -U \"$POSTGRES_USER\" -d \"$POSTGRES_DB\" -At -c \"$1\"" sh "SELECT account_id || '|' || event_id || '|' || kafka_partition::text || '|' || kafka_offset::text FROM analytics_events WHERE event_id LIKE 'auto-order-20261217-230430-c01600-%' ORDER BY account_id, kafka_offset;"
+
+OUTPUT:
+ACC-AUTO-ORDER-A|auto-order-20261217-230430-c01600-A-01|2|732
+ACC-AUTO-ORDER-A|auto-order-20261217-230430-c01600-A-02|2|734
+ACC-AUTO-ORDER-A|auto-order-20261217-230430-c01600-A-03|2|736
+ACC-AUTO-ORDER-A|auto-order-20261217-230430-c01600-A-04|2|738
+ACC-AUTO-ORDER-A|auto-order-20261217-230430-c01600-A-05|2|740
+ACC-AUTO-ORDER-B|auto-order-20261217-230430-c01600-B-01|2|733
+ACC-AUTO-ORDER-B|auto-order-20261217-230430-c01600-B-02|2|735
+ACC-AUTO-ORDER-B|auto-order-20261217-230430-c01600-B-03|2|737
+ACC-AUTO-ORDER-B|auto-order-20261217-230430-c01600-B-04|2|739
+ACC-AUTO-ORDER-B|auto-order-20261217-230430-c01600-B-05|2|741
+

@@ -1,0 +1,14 @@
+ASSIGNMENT 4 - VIDEO / EVIDENCE RUN METADATA
+Run ID: 20261217-223955
+Started (local): 2026-12-17T22:39:55+03:30
+Finished (local): 2026-12-17T23:02:48+03:30
+Suite: all
+Namespace: banking-a4
+Project directory: E:\SharifiProject\distributed-financial-events-a4
+Host OS: Windows-11-10.0.27934-SP0
+Python: 3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]
+Python executable: C:\Users\zolan\AppData\Local\Programs\Python\Python313\python.exe
+Producer URL: http://127.0.0.1:51352
+Safety: this runner does not delete the namespace, PVCs or PostgreSQL rows.
+Mutating actions: Test 02 deletes one Analytics Pod; Test 06 resets Analytics offsets after YES; Bonus scales Kafka 3 -> 2 -> 3 after YES.
+Evidence is captured from live command output; no PASS result is pre-populated.

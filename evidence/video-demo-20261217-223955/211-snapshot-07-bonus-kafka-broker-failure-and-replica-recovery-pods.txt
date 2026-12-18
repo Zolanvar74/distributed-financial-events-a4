@@ -1,0 +1,16 @@
+COMMAND:
+minikube kubectl -- -n banking-a4 get pods -o wide
+
+OUTPUT:
+NAME                                  READY   STATUS      RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+analytics-consumer-66bc5fbd97-88qh9   1/1     Running     0          8m29s   10.244.0.60   minikube   <none>           <none>
+analytics-consumer-66bc5fbd97-cdrvd   1/1     Running     0          8m29s   10.244.0.59   minikube   <none>           <none>
+fraud-consumer-7d5bbd55c8-mzpvn       1/1     Running     0          29m     10.244.0.55   minikube   <none>           <none>
+fraud-consumer-7d5bbd55c8-qbpmt       1/1     Running     0          29m     10.244.0.52   minikube   <none>           <none>
+kafka-0                               1/1     Running     0          27m     10.244.0.57   minikube   <none>           <none>
+kafka-1                               1/1     Running     0          28m     10.244.0.56   minikube   <none>           <none>
+kafka-2                               1/1     Running     0          45s     10.244.0.61   minikube   <none>           <none>
+kafka-topic-init-q2rsb                0/1     Completed   0          29m     10.244.0.48   minikube   <none>           <none>
+postgres-0                            1/1     Running     0          29m     10.244.0.50   minikube   <none>           <none>
+producer-6dcb44bd6d-sxthp             1/1     Running     0          29m     10.244.0.49   minikube   <none>           <none>
+

@@ -1,0 +1,9 @@
+COMMAND:
+minikube kubectl -- -n banking-a4 exec kafka-0 -- /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server kafka-bootstrap:9092 --describe --group analytics-group
+
+OUTPUT:
+
+GROUP           TOPIC            PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                              HOST            CLIENT-ID
+analytics-group financial-events 1          1816            1816            0               kafka-python-2.2.15-7b511cfb-564c-4763-929e-3bd3fbea0918 /10.244.0.68    kafka-python-2.2.15
+analytics-group financial-events 0          450             450             0               kafka-python-2.2.15-7b511cfb-564c-4763-929e-3bd3fbea0918 /10.244.0.68    kafka-python-2.2.15
+analytics-group financial-events 2          509             509             0               kafka-python-2.2.15-ee78f345-0ade-4ad5-87a3-5ffb7d6aa78e /10.244.0.69    kafka-python-2.2.15

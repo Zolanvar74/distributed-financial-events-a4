@@ -1,0 +1,22 @@
+COMMAND:
+POST same event twice
+
+OUTPUT:
+{
+  "first": {
+    "status": "accepted",
+    "event_id": "auto-replay-20261217-223955-d07b6fc4",
+    "topic": "financial-events",
+    "partition": 0,
+    "offset": 540,
+    "key": "ACC-REPLAY-223955"
+  },
+  "second": {
+    "status": "accepted",
+    "event_id": "auto-replay-20261217-223955-d07b6fc4",
+    "topic": "financial-events",
+    "partition": 0,
+    "offset": 541,
+    "key": "ACC-REPLAY-223955"
+  }
+}

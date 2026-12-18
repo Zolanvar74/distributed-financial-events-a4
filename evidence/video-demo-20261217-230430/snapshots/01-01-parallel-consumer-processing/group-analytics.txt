@@ -1,0 +1,5 @@
+
+GROUP           TOPIC            PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                              HOST            CLIENT-ID
+analytics-group financial-events 1          2416            2416            0               kafka-python-2.2.15-07f93c83-1e98-4dc4-8411-bb2fd058e62e /10.244.0.59    kafka-python-2.2.15
+analytics-group financial-events 0          602             602             0               kafka-python-2.2.15-07f93c83-1e98-4dc4-8411-bb2fd058e62e /10.244.0.59    kafka-python-2.2.15
+analytics-group financial-events 2          670             670             0               kafka-python-2.2.15-1b5adbc3-79f9-472e-8c43-8776ca40ea10 /10.244.0.60    kafka-python-2.2.15

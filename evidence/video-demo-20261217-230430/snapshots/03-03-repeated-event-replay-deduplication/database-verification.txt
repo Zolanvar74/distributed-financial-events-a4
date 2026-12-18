@@ -1,0 +1,5 @@
+DATABASE VERIFICATION
+analytics_events=4041
+fraud_events=4041
+suspicious_events=1050
+event_id is PRIMARY KEY in both result tables; repeated IDs cannot create a second row.

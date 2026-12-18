@@ -1,0 +1,5 @@
+COMMAND:
+GET /ready
+
+OUTPUT:
+{"status":"ready","topic":"financial-events"}

@@ -1,0 +1,3 @@
+NAME       READY   AGE    CONTAINERS   IMAGES
+kafka      3/3     6d7h   kafka        bank-kafka:3.9.1
+postgres   1/1     6d7h   postgres     postgres:16.6-alpine

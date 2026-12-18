@@ -1,0 +1,31 @@
+COMMAND:
+minikube kubectl -- -n banking-a4 logs -l app=fraud-consumer --prefix --since=10m --tail=100
+
+OUTPUT:
+[pod/fraud-consumer-7d5bbd55c8-qbpmt/fraud-consumer] 2026-12-17 19:16:42,771 INFO financial-consumer PROCESSED role=fraud group=fraud-group event_id=auto-order-20261217-223955-875987-A-01 account_id=ACC-AUTO-ORDER-A partition=2 offset=599 attempt=1 outcome=fraud_saved suspicious=False reason=None
+[pod/fraud-consumer-7d5bbd55c8-qbpmt/fraud-consumer] 2026-12-17 19:16:42,784 INFO financial-consumer OFFSET_COMMITTED group=fraud-group partition=2 offset=599
+[pod/fraud-consumer-7d5bbd55c8-qbpmt/fraud-consumer] 2026-12-17 19:16:42,994 INFO financial-consumer PROCESSED role=fraud group=fraud-group event_id=auto-order-20261217-223955-875987-B-01 account_id=ACC-AUTO-ORDER-B partition=2 offset=600 attempt=1 outcome=fraud_saved suspicious=False reason=None
+[pod/fraud-consumer-7d5bbd55c8-qbpmt/fraud-consumer] 2026-12-17 19:16:43,017 INFO financial-consumer OFFSET_COMMITTED group=fraud-group partition=2 offset=600
+[pod/fraud-consumer-7d5bbd55c8-qbpmt/fraud-consumer] 2026-12-17 19:16:43,119 INFO financial-consumer PROCESSED role=fraud group=fraud-group event_id=auto-order-20261217-223955-875987-A-02 account_id=ACC-AUTO-ORDER-A partition=2 offset=601 attempt=1 outcome=fraud_saved suspicious=False reason=None
+[pod/fraud-consumer-7d5bbd55c8-qbpmt/fraud-consumer] 2026-12-17 19:16:43,135 INFO financial-consumer OFFSET_COMMITTED group=fraud-group partition=2 offset=601
+[pod/fraud-consumer-7d5bbd55c8-qbpmt/fraud-consumer] 2026-12-17 19:16:43,310 INFO financial-consumer PROCESSED role=fraud group=fraud-group event_id=auto-order-20261217-223955-875987-B-02 account_id=ACC-AUTO-ORDER-B partition=2 offset=602 attempt=1 outcome=fraud_saved suspicious=False reason=None
+[pod/fraud-consumer-7d5bbd55c8-qbpmt/fraud-consumer] 2026-12-17 19:16:43,340 INFO financial-consumer OFFSET_COMMITTED group=fraud-group partition=2 offset=602
+[pod/fraud-consumer-7d5bbd55c8-qbpmt/fraud-consumer] 2026-12-17 19:16:43,442 INFO financial-consumer PROCESSED role=fraud group=fraud-group event_id=auto-order-20261217-223955-875987-A-03 account_id=ACC-AUTO-ORDER-A partition=2 offset=603 attempt=1 outcome=fraud_saved suspicious=False reason=None
+[pod/fraud-consumer-7d5bbd55c8-qbpmt/fraud-consumer] 2026-12-17 19:16:43,457 INFO financial-consumer OFFSET_COMMITTED group=fraud-group partition=2 offset=603
+[pod/fraud-consumer-7d5bbd55c8-qbpmt/fraud-consumer] 2026-12-17 19:16:43,542 INFO financial-consumer PROCESSED role=fraud group=fraud-group event_id=auto-order-20261217-223955-875987-B-03 account_id=ACC-AUTO-ORDER-B partition=2 offset=604 attempt=1 outcome=fraud_saved suspicious=False reason=None
+[pod/fraud-consumer-7d5bbd55c8-qbpmt/fraud-consumer] 2026-12-17 19:16:43,554 INFO financial-consumer OFFSET_COMMITTED group=fraud-group partition=2 offset=604
+[pod/fraud-consumer-7d5bbd55c8-qbpmt/fraud-consumer] 2026-12-17 19:16:43,677 INFO financial-consumer PROCESSED role=fraud group=fraud-group event_id=auto-order-20261217-223955-875987-A-04 account_id=ACC-AUTO-ORDER-A partition=2 offset=605 attempt=1 outcome=fraud_saved suspicious=False reason=None
+[pod/fraud-consumer-7d5bbd55c8-qbpmt/fraud-consumer] 2026-12-17 19:16:43,693 INFO financial-consumer OFFSET_COMMITTED group=fraud-group partition=2 offset=605
+[pod/fraud-consumer-7d5bbd55c8-qbpmt/fraud-consumer] 2026-12-17 19:16:43,843 INFO financial-consumer PROCESSED role=fraud group=fraud-group event_id=auto-order-20261217-223955-875987-B-04 account_id=ACC-AUTO-ORDER-B partition=2 offset=606 attempt=1 outcome=fraud_saved suspicious=False reason=None
+[pod/fraud-consumer-7d5bbd55c8-qbpmt/fraud-consumer] 2026-12-17 19:16:43,885 INFO financial-consumer OFFSET_COMMITTED group=fraud-group partition=2 offset=606
+[pod/fraud-consumer-7d5bbd55c8-qbpmt/fraud-consumer] 2026-12-17 19:16:44,014 INFO financial-consumer PROCESSED role=fraud group=fraud-group event_id=auto-order-20261217-223955-875987-A-05 account_id=ACC-AUTO-ORDER-A partition=2 offset=607 attempt=1 outcome=fraud_saved suspicious=False reason=None
+[pod/fraud-consumer-7d5bbd55c8-qbpmt/fraud-consumer] 2026-12-17 19:16:44,070 INFO financial-consumer OFFSET_COMMITTED group=fraud-group partition=2 offset=607
+[pod/fraud-consumer-7d5bbd55c8-qbpmt/fraud-consumer] 2026-12-17 19:16:44,142 INFO financial-consumer PROCESSED role=fraud group=fraud-group event_id=auto-order-20261217-223955-875987-B-05 account_id=ACC-AUTO-ORDER-B partition=2 offset=608 attempt=1 outcome=fraud_saved suspicious=False reason=None
+[pod/fraud-consumer-7d5bbd55c8-qbpmt/fraud-consumer] 2026-12-17 19:16:44,177 INFO financial-consumer OFFSET_COMMITTED group=fraud-group partition=2 offset=608
+[pod/fraud-consumer-7d5bbd55c8-qbpmt/fraud-consumer] 2026-12-17 19:17:53,600 INFO kafka.client Closing idle connection 3, last active 540000 ms ago
+[pod/fraud-consumer-7d5bbd55c8-qbpmt/fraud-consumer] 2026-12-17 19:17:53,600 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.2.15, node_id=3 host=kafka-2.kafka-headless.banking-a4.svc.cluster.local:9092 <connected> [IPv4 ('10.244.0.53', 9092)]>: Closing connection. 
+[pod/fraud-consumer-7d5bbd55c8-qbpmt/fraud-consumer] 2026-12-17 19:18:38,422 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=2 host=kafka-1.kafka-headless.banking-a4.svc.cluster.local:9092 <connecting> [IPv4 ('10.244.0.56', 9092)]>: connecting to kafka-1.kafka-headless.banking-a4.svc.cluster.local:9092 [('10.244.0.56', 9092) IPv4]
+[pod/fraud-consumer-7d5bbd55c8-qbpmt/fraud-consumer] 2026-12-17 19:18:38,423 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=2 host=kafka-1.kafka-headless.banking-a4.svc.cluster.local:9092 <connected> [IPv4 ('10.244.0.56', 9092)]>: Connection complete.
+[pod/fraud-consumer-7d5bbd55c8-qbpmt/fraud-consumer] 2026-12-17 19:18:38,457 ERROR financial-consumer SENT_TO_DLQ source=financial-events[2]@609 dlq=financial-events-dlq[2]@13 reason=ValidationError
+[pod/fraud-consumer-7d5bbd55c8-qbpmt/fraud-consumer] 2026-12-17 19:18:38,463 INFO financial-consumer OFFSET_COMMITTED after DLQ partition=2 offset=609
+

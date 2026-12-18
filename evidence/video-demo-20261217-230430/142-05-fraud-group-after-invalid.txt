@@ -1,0 +1,9 @@
+COMMAND:
+consumer group after DLQ
+
+OUTPUT:
+
+GROUP           TOPIC            PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                              HOST            CLIENT-ID
+fraud-group     financial-events 1          2656            2656            0               kafka-python-2.2.15-230bcb52-3ee0-4d66-ac0d-6d0ec337955a /10.244.0.55    kafka-python-2.2.15
+fraud-group     financial-events 0          662             662             0               kafka-python-2.2.15-230bcb52-3ee0-4d66-ac0d-6d0ec337955a /10.244.0.55    kafka-python-2.2.15
+fraud-group     financial-events 2          743             743             0               kafka-python-2.2.15-a04a5ed7-cef1-4d42-bd02-e218e2c5d674 /10.244.0.52    kafka-python-2.2.15

@@ -1,0 +1,65 @@
+COMMAND:
+minikube kubectl -- -n banking-a4 logs deployment/producer --since=10m --tail=60
+
+OUTPUT:
+INFO:     10.244.0.1:53638 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:59906 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:59922 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:59930 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:55658 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:55670 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:55674 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:54460 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:54464 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:54480 - "GET /health HTTP/1.1" 200 OK
+2026-12-17 19:16:42,646 INFO financial-producer PUBLISHED event_id=auto-order-20261217-223955-875987-A-01 account_id=ACC-AUTO-ORDER-A partition=2 offset=599
+INFO:     127.0.0.1:37730 - "POST /events HTTP/1.1" 202 Accepted
+2026-12-17 19:16:42,816 INFO financial-producer PUBLISHED event_id=auto-order-20261217-223955-875987-B-01 account_id=ACC-AUTO-ORDER-B partition=2 offset=600
+INFO:     127.0.0.1:37746 - "POST /events HTTP/1.1" 202 Accepted
+2026-12-17 19:16:42,927 INFO financial-producer PUBLISHED event_id=auto-order-20261217-223955-875987-A-02 account_id=ACC-AUTO-ORDER-A partition=2 offset=601
+INFO:     127.0.0.1:37752 - "POST /events HTTP/1.1" 202 Accepted
+2026-12-17 19:16:43,013 INFO financial-producer PUBLISHED event_id=auto-order-20261217-223955-875987-B-02 account_id=ACC-AUTO-ORDER-B partition=2 offset=602
+INFO:     127.0.0.1:37756 - "POST /events HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:37760 - "POST /events HTTP/1.1" 202 Accepted
+2026-12-17 19:16:43,229 INFO financial-producer PUBLISHED event_id=auto-order-20261217-223955-875987-A-03 account_id=ACC-AUTO-ORDER-A partition=2 offset=603
+2026-12-17 19:16:43,379 INFO financial-producer PUBLISHED event_id=auto-order-20261217-223955-875987-B-03 account_id=ACC-AUTO-ORDER-B partition=2 offset=604
+INFO:     127.0.0.1:37772 - "POST /events HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:37780 - "POST /events HTTP/1.1" 202 Accepted
+2026-12-17 19:16:43,491 INFO financial-producer PUBLISHED event_id=auto-order-20261217-223955-875987-A-04 account_id=ACC-AUTO-ORDER-A partition=2 offset=605
+INFO:     127.0.0.1:37794 - "POST /events HTTP/1.1" 202 Accepted
+2026-12-17 19:16:43,584 INFO financial-producer PUBLISHED event_id=auto-order-20261217-223955-875987-B-04 account_id=ACC-AUTO-ORDER-B partition=2 offset=606
+2026-12-17 19:16:43,711 INFO financial-producer PUBLISHED event_id=auto-order-20261217-223955-875987-A-05 account_id=ACC-AUTO-ORDER-A partition=2 offset=607
+INFO:     127.0.0.1:37810 - "POST /events HTTP/1.1" 202 Accepted
+INFO:     10.244.0.1:44094 - "GET /ready HTTP/1.1" 200 OK
+2026-12-17 19:16:43,795 INFO financial-producer PUBLISHED event_id=auto-order-20261217-223955-875987-B-05 account_id=ACC-AUTO-ORDER-B partition=2 offset=608
+INFO:     127.0.0.1:37814 - "POST /events HTTP/1.1" 202 Accepted
+INFO:     10.244.0.1:44108 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:44112 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:47626 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:47634 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:47648 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:37002 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:37004 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:37012 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:53128 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:53144 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:53154 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:43376 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:43380 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:43386 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:42242 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:42252 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:42254 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:34872 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:34888 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:34894 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:49232 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:49238 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:49248 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:51410 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:51422 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:51432 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:57950 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:57952 - "GET /ready HTTP/1.1" 200 OK
+INFO:     10.244.0.1:57958 - "GET /health HTTP/1.1" 200 OK
+
