@@ -8,3 +8,6 @@ venv/
 .DS_Store
 artifacts/*
 !artifacts/.gitkeep
+/docs/
+/run-test-01.cmd
+/run-video-demo.cmd
